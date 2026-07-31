@@ -1,0 +1,50 @@
+{
+  "round_id": "ROUND-0012",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Sensores e automação",
+  "source_ids": [
+    "SRC-000131",
+    "SRC-000132",
+    "SRC-000133",
+    "SRC-000134",
+    "SRC-000135",
+    "SRC-000136",
+    "SRC-000137",
+    "SRC-000138",
+    "SRC-000139",
+    "SRC-000140"
+  ],
+  "study_ids": [
+    "STUDY-000131",
+    "STUDY-000132",
+    "STUDY-000133",
+    "STUDY-000134",
+    "STUDY-000135",
+    "STUDY-000136",
+    "STUDY-000137",
+    "STUDY-000138",
+    "STUDY-000139",
+    "STUDY-000140"
+  ],
+  "claim_ids": [
+    "CLAIM-000131",
+    "CLAIM-000132",
+    "CLAIM-000133",
+    "CLAIM-000134",
+    "CLAIM-000135",
+    "CLAIM-000136",
+    "CLAIM-000137",
+    "CLAIM-000138",
+    "CLAIM-000139",
+    "CLAIM-000140"
+  ],
+  "gap_ids": [
+    "GAP-000042",
+    "GAP-000043",
+    "GAP-000044",
+    "GAP-000045",
+    "GAP-000046"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

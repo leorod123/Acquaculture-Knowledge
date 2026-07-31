@@ -1,0 +1,56 @@
+{
+  "round_id": "ROUND-0009",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Digestato e recuperação de nutrientes",
+  "source_ids": [
+    "SRC-000099",
+    "SRC-000100",
+    "SRC-000101",
+    "SRC-000102",
+    "SRC-000103",
+    "SRC-000104",
+    "SRC-000105",
+    "SRC-000106",
+    "SRC-000107",
+    "SRC-000108",
+    "SRC-000109",
+    "SRC-000110"
+  ],
+  "study_ids": [
+    "STUDY-000099",
+    "STUDY-000100",
+    "STUDY-000101",
+    "STUDY-000102",
+    "STUDY-000103",
+    "STUDY-000104",
+    "STUDY-000105",
+    "STUDY-000106",
+    "STUDY-000107",
+    "STUDY-000108",
+    "STUDY-000109",
+    "STUDY-000110"
+  ],
+  "claim_ids": [
+    "CLAIM-000099",
+    "CLAIM-000100",
+    "CLAIM-000101",
+    "CLAIM-000102",
+    "CLAIM-000103",
+    "CLAIM-000104",
+    "CLAIM-000105",
+    "CLAIM-000106",
+    "CLAIM-000107",
+    "CLAIM-000108",
+    "CLAIM-000109",
+    "CLAIM-000110"
+  ],
+  "gap_ids": [
+    "GAP-000026",
+    "GAP-000027",
+    "GAP-000028",
+    "GAP-000029",
+    "GAP-000030"
+  ],
+  "source_count_added": 12,
+  "status": "completed"
+}

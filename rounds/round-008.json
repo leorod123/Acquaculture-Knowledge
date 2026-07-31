@@ -1,0 +1,49 @@
+{
+  "round_id": "ROUND-0008",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Cultivo e fisiologia da Spirulina",
+  "source_ids": [
+    "SRC-000089",
+    "SRC-000090",
+    "SRC-000091",
+    "SRC-000092",
+    "SRC-000093",
+    "SRC-000094",
+    "SRC-000095",
+    "SRC-000096",
+    "SRC-000097",
+    "SRC-000098"
+  ],
+  "study_ids": [
+    "STUDY-000089",
+    "STUDY-000090",
+    "STUDY-000091",
+    "STUDY-000092",
+    "STUDY-000093",
+    "STUDY-000094",
+    "STUDY-000095",
+    "STUDY-000096",
+    "STUDY-000097",
+    "STUDY-000098"
+  ],
+  "claim_ids": [
+    "CLAIM-000089",
+    "CLAIM-000090",
+    "CLAIM-000091",
+    "CLAIM-000092",
+    "CLAIM-000093",
+    "CLAIM-000094",
+    "CLAIM-000095",
+    "CLAIM-000096",
+    "CLAIM-000097",
+    "CLAIM-000098"
+  ],
+  "gap_ids": [
+    "GAP-000022",
+    "GAP-000023",
+    "GAP-000024",
+    "GAP-000025"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

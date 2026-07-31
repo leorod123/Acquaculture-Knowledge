@@ -1,0 +1,50 @@
+{
+  "round_id": "ROUND-0013",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Metabolismo e fisiologia nutricional de tilápias",
+  "source_ids": [
+    "SRC-000141",
+    "SRC-000142",
+    "SRC-000143",
+    "SRC-000144",
+    "SRC-000145",
+    "SRC-000146",
+    "SRC-000147",
+    "SRC-000148",
+    "SRC-000149",
+    "SRC-000150"
+  ],
+  "study_ids": [
+    "STUDY-000141",
+    "STUDY-000142",
+    "STUDY-000143",
+    "STUDY-000144",
+    "STUDY-000145",
+    "STUDY-000146",
+    "STUDY-000147",
+    "STUDY-000148",
+    "STUDY-000149",
+    "STUDY-000150"
+  ],
+  "claim_ids": [
+    "CLAIM-000141",
+    "CLAIM-000142",
+    "CLAIM-000143",
+    "CLAIM-000144",
+    "CLAIM-000145",
+    "CLAIM-000146",
+    "CLAIM-000147",
+    "CLAIM-000148",
+    "CLAIM-000149",
+    "CLAIM-000150"
+  ],
+  "gap_ids": [
+    "GAP-000047",
+    "GAP-000048",
+    "GAP-000049",
+    "GAP-000050",
+    "GAP-000051"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

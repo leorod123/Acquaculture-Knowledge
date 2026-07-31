@@ -1,0 +1,44 @@
+{
+  "round_id": "ROUND-006",
+  "sequence": 6,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Alimentação, frequência e FCR",
+  "source_ids": [
+    "SRC-000065",
+    "SRC-000066",
+    "SRC-000067",
+    "SRC-000068",
+    "SRC-000069",
+    "SRC-000070",
+    "SRC-000071",
+    "SRC-000072",
+    "SRC-000073",
+    "SRC-000074",
+    "SRC-000075",
+    "SRC-000076"
+  ],
+  "claim_ids": [
+    "CLAIM-000065",
+    "CLAIM-000066",
+    "CLAIM-000067",
+    "CLAIM-000068",
+    "CLAIM-000069",
+    "CLAIM-000070",
+    "CLAIM-000071",
+    "CLAIM-000072",
+    "CLAIM-000073",
+    "CLAIM-000074",
+    "CLAIM-000075",
+    "CLAIM-000076"
+  ],
+  "gap_ids": [
+    "GAP-000016",
+    "GAP-000017",
+    "GAP-000018"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

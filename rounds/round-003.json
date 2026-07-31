@@ -1,0 +1,50 @@
+{
+  "round_id": "ROUND-003",
+  "sequence": 3,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Vitaminas, minerais e defesa antioxidante",
+  "source_ids": [
+    "SRC-000024",
+    "SRC-000025",
+    "SRC-000026",
+    "SRC-000027",
+    "SRC-000028",
+    "SRC-000029",
+    "SRC-000030",
+    "SRC-000031",
+    "SRC-000032",
+    "SRC-000033",
+    "SRC-000034",
+    "SRC-000035",
+    "SRC-000036",
+    "SRC-000037",
+    "SRC-000038"
+  ],
+  "claim_ids": [
+    "CLAIM-000024",
+    "CLAIM-000025",
+    "CLAIM-000026",
+    "CLAIM-000027",
+    "CLAIM-000028",
+    "CLAIM-000029",
+    "CLAIM-000030",
+    "CLAIM-000031",
+    "CLAIM-000032",
+    "CLAIM-000033",
+    "CLAIM-000034",
+    "CLAIM-000035",
+    "CLAIM-000036",
+    "CLAIM-000037",
+    "CLAIM-000038"
+  ],
+  "gap_ids": [
+    "GAP-000007",
+    "GAP-000008",
+    "GAP-000009"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "round_id": "ROUND-005",
+  "sequence": 5,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Oxigênio, temperatura, exercício e hidráulica fisiológica",
+  "source_ids": [
+    "SRC-000053",
+    "SRC-000054",
+    "SRC-000055",
+    "SRC-000056",
+    "SRC-000057",
+    "SRC-000058",
+    "SRC-000059",
+    "SRC-000060",
+    "SRC-000061",
+    "SRC-000062",
+    "SRC-000063",
+    "SRC-000064"
+  ],
+  "claim_ids": [
+    "CLAIM-000053",
+    "CLAIM-000054",
+    "CLAIM-000055",
+    "CLAIM-000056",
+    "CLAIM-000057",
+    "CLAIM-000058",
+    "CLAIM-000059",
+    "CLAIM-000060",
+    "CLAIM-000061",
+    "CLAIM-000062",
+    "CLAIM-000063",
+    "CLAIM-000064"
+  ],
+  "gap_ids": [
+    "GAP-000013",
+    "GAP-000014",
+    "GAP-000015"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

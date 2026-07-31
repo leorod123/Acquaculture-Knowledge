@@ -1,0 +1,48 @@
+{
+  "round_id": "ROUND-004",
+  "sequence": 4,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Osmorregulação e qualidade da água",
+  "source_ids": [
+    "SRC-000039",
+    "SRC-000040",
+    "SRC-000041",
+    "SRC-000042",
+    "SRC-000043",
+    "SRC-000044",
+    "SRC-000045",
+    "SRC-000046",
+    "SRC-000047",
+    "SRC-000048",
+    "SRC-000049",
+    "SRC-000050",
+    "SRC-000051",
+    "SRC-000052"
+  ],
+  "claim_ids": [
+    "CLAIM-000039",
+    "CLAIM-000040",
+    "CLAIM-000041",
+    "CLAIM-000042",
+    "CLAIM-000043",
+    "CLAIM-000044",
+    "CLAIM-000045",
+    "CLAIM-000046",
+    "CLAIM-000047",
+    "CLAIM-000048",
+    "CLAIM-000049",
+    "CLAIM-000050",
+    "CLAIM-000051",
+    "CLAIM-000052"
+  ],
+  "gap_ids": [
+    "GAP-000010",
+    "GAP-000011",
+    "GAP-000012"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

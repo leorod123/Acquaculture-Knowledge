@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ResearchGap",
+  "type": "object",
+  "required": [
+    "gap_id",
+    "description",
+    "status"
+  ],
+  "properties": {
+    "gap_id": {
+      "type": "string",
+      "pattern": "^GAP-[0-9]{6}$"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  }
+}

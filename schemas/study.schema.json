@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study",
+  "type": "object",
+  "required": [
+    "study_id",
+    "source_id",
+    "title",
+    "extraction_status"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string",
+      "pattern": "^STUDY-[0-9]{6}$"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{6}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "extraction_status": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "round_id": "ROUND-0015",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Proteína e aminoácidos",
+  "source_ids": [
+    "SRC-000162",
+    "SRC-000163",
+    "SRC-000164",
+    "SRC-000165",
+    "SRC-000166",
+    "SRC-000167",
+    "SRC-000168",
+    "SRC-000169",
+    "SRC-000170",
+    "SRC-000171"
+  ],
+  "study_ids": [
+    "STUDY-000162",
+    "STUDY-000163",
+    "STUDY-000164",
+    "STUDY-000165",
+    "STUDY-000166",
+    "STUDY-000167",
+    "STUDY-000168",
+    "STUDY-000169",
+    "STUDY-000170",
+    "STUDY-000171"
+  ],
+  "claim_ids": [
+    "CLAIM-000162",
+    "CLAIM-000163",
+    "CLAIM-000164",
+    "CLAIM-000165",
+    "CLAIM-000166",
+    "CLAIM-000167",
+    "CLAIM-000168",
+    "CLAIM-000169",
+    "CLAIM-000170",
+    "CLAIM-000171"
+  ],
+  "gap_ids": [
+    "GAP-000057",
+    "GAP-000058",
+    "GAP-000059",
+    "GAP-000060",
+    "GAP-000061",
+    "GAP-000062"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

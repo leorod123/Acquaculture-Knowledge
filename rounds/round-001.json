@@ -1,0 +1,40 @@
+{
+  "round_id": "ROUND-001",
+  "sequence": 1,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Fisiologia nutricional, digestão e metabolismo",
+  "source_ids": [
+    "SRC-000001",
+    "SRC-000002",
+    "SRC-000003",
+    "SRC-000004",
+    "SRC-000005",
+    "SRC-000006",
+    "SRC-000007",
+    "SRC-000008",
+    "SRC-000009",
+    "SRC-000010"
+  ],
+  "claim_ids": [
+    "CLAIM-000001",
+    "CLAIM-000002",
+    "CLAIM-000003",
+    "CLAIM-000004",
+    "CLAIM-000005",
+    "CLAIM-000006",
+    "CLAIM-000007",
+    "CLAIM-000008",
+    "CLAIM-000009",
+    "CLAIM-000010"
+  ],
+  "gap_ids": [
+    "GAP-000001",
+    "GAP-000002",
+    "GAP-000003"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

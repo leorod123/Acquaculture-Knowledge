@@ -1,0 +1,46 @@
+{
+  "round_id": "ROUND-002",
+  "sequence": 2,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Aminoácidos digestíveis, retenção proteica e excreção nitrogenada",
+  "source_ids": [
+    "SRC-000011",
+    "SRC-000012",
+    "SRC-000013",
+    "SRC-000014",
+    "SRC-000015",
+    "SRC-000016",
+    "SRC-000017",
+    "SRC-000018",
+    "SRC-000019",
+    "SRC-000020",
+    "SRC-000021",
+    "SRC-000022",
+    "SRC-000023"
+  ],
+  "claim_ids": [
+    "CLAIM-000011",
+    "CLAIM-000012",
+    "CLAIM-000013",
+    "CLAIM-000014",
+    "CLAIM-000015",
+    "CLAIM-000016",
+    "CLAIM-000017",
+    "CLAIM-000018",
+    "CLAIM-000019",
+    "CLAIM-000020",
+    "CLAIM-000021",
+    "CLAIM-000022",
+    "CLAIM-000023"
+  ],
+  "gap_ids": [
+    "GAP-000004",
+    "GAP-000005",
+    "GAP-000006"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

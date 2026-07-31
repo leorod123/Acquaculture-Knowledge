@@ -1,0 +1,50 @@
+{
+  "round_id": "ROUND-0011",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "CO₂ e gases de combustão",
+  "source_ids": [
+    "SRC-000121",
+    "SRC-000122",
+    "SRC-000123",
+    "SRC-000124",
+    "SRC-000125",
+    "SRC-000126",
+    "SRC-000127",
+    "SRC-000128",
+    "SRC-000129",
+    "SRC-000130"
+  ],
+  "study_ids": [
+    "STUDY-000121",
+    "STUDY-000122",
+    "STUDY-000123",
+    "STUDY-000124",
+    "STUDY-000125",
+    "STUDY-000126",
+    "STUDY-000127",
+    "STUDY-000128",
+    "STUDY-000129",
+    "STUDY-000130"
+  ],
+  "claim_ids": [
+    "CLAIM-000121",
+    "CLAIM-000122",
+    "CLAIM-000123",
+    "CLAIM-000124",
+    "CLAIM-000125",
+    "CLAIM-000126",
+    "CLAIM-000127",
+    "CLAIM-000128",
+    "CLAIM-000129",
+    "CLAIM-000130"
+  ],
+  "gap_ids": [
+    "GAP-000037",
+    "GAP-000038",
+    "GAP-000039",
+    "GAP-000040",
+    "GAP-000041"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

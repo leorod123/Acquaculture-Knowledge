@@ -1,0 +1,44 @@
+{
+  "round_id": "ROUND-007",
+  "sequence": 7,
+  "executed_at": "2026-07-30T08:51:00-03:00",
+  "focus": "Spirulina como alimento e ingrediente funcional",
+  "source_ids": [
+    "SRC-000077",
+    "SRC-000078",
+    "SRC-000079",
+    "SRC-000080",
+    "SRC-000081",
+    "SRC-000082",
+    "SRC-000083",
+    "SRC-000084",
+    "SRC-000085",
+    "SRC-000086",
+    "SRC-000087",
+    "SRC-000088"
+  ],
+  "claim_ids": [
+    "CLAIM-000077",
+    "CLAIM-000078",
+    "CLAIM-000079",
+    "CLAIM-000080",
+    "CLAIM-000081",
+    "CLAIM-000082",
+    "CLAIM-000083",
+    "CLAIM-000084",
+    "CLAIM-000085",
+    "CLAIM-000086",
+    "CLAIM-000087",
+    "CLAIM-000088"
+  ],
+  "gap_ids": [
+    "GAP-000019",
+    "GAP-000020",
+    "GAP-000021"
+  ],
+  "status": "migrated_from_chat",
+  "immutability": "do_not_edit; supersede with correction records",
+  "notes": [
+    "The original round was delivered in chat. This record is a normalized migration, not a verbatim transcript."
+  ]
+}

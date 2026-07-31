@@ -1,0 +1,159 @@
+{"concept_id": "CONCEPT-000001", "name": "Arthrospira_maxima", "label_pt": "Arthrospira maxima", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000002", "name": "BL_s", "label_pt": "BL s", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000003", "name": "Edwardsiella", "label_pt": "Edwardsiella", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000004", "name": "FCR", "label_pt": "FCR", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000005", "name": "GIFT", "label_pt": "GIFT", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000006", "name": "QTL", "label_pt": "QTL", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000007", "name": "RAS", "label_pt": "RAS", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000008", "name": "absorption", "label_pt": "absorption", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000009", "name": "acid_base", "label_pt": "acid base", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000010", "name": "alkalinity", "label_pt": "alkalinity", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000011", "name": "amino_acid_requirements", "label_pt": "amino acid requirements", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000012", "name": "amino_acids", "label_pt": "amino acids", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000013", "name": "ammonia", "label_pt": "ammonia", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000014", "name": "ammonia_stress", "label_pt": "ammonia stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000015", "name": "antioxidants", "label_pt": "antioxidants", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000016", "name": "appetite", "label_pt": "appetite", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000017", "name": "aquaculture", "label_pt": "aquaculture", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000018", "name": "aquafeed", "label_pt": "aquafeed", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000019", "name": "betaine", "label_pt": "betaine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000020", "name": "bioavailability", "label_pt": "bioavailability", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000021", "name": "biofloc", "label_pt": "biofloc", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000022", "name": "carbohydrate_metabolism", "label_pt": "carbohydrate metabolism", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000023", "name": "carbohydrates", "label_pt": "carbohydrates", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000024", "name": "cardiac_metabolism", "label_pt": "cardiac metabolism", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000025", "name": "cardiorespiratory", "label_pt": "cardiorespiratory", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000026", "name": "chloride", "label_pt": "chloride", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000027", "name": "cold_stress", "label_pt": "cold stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000028", "name": "compensatory_growth", "label_pt": "compensatory growth", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000029", "name": "computer_vision", "label_pt": "computer vision", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000030", "name": "development", "label_pt": "development", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000031", "name": "dietary_lipids", "label_pt": "dietary lipids", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000032", "name": "dietary_protein", "label_pt": "dietary protein", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000033", "name": "digestibility", "label_pt": "digestibility", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000034", "name": "digestible_lysine", "label_pt": "digestible lysine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000035", "name": "digestible_threonine", "label_pt": "digestible threonine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000036", "name": "digestion", "label_pt": "digestion", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000037", "name": "digestive_enzymes", "label_pt": "digestive enzymes", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000038", "name": "disease_resistance", "label_pt": "disease resistance", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000039", "name": "dissolved_oxygen", "label_pt": "dissolved oxygen", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000040", "name": "dose_response", "label_pt": "dose response", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000041", "name": "enteroendocrine", "label_pt": "enteroendocrine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000042", "name": "exercise", "label_pt": "exercise", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000043", "name": "fasting", "label_pt": "fasting", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000044", "name": "feed_intake", "label_pt": "feed intake", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000045", "name": "feed_restriction", "label_pt": "feed restriction", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000046", "name": "feeding_frequency", "label_pt": "feeding frequency", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000047", "name": "feeding_rate", "label_pt": "feeding rate", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000048", "name": "fish_nutrition", "label_pt": "fish nutrition", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000049", "name": "fish_physiology", "label_pt": "fish physiology", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000050", "name": "flow_rate", "label_pt": "flow rate", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000051", "name": "functional_additive", "label_pt": "functional additive", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000052", "name": "functional_amino_acids", "label_pt": "functional amino acids", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000053", "name": "gastric_evacuaton", "label_pt": "gastric evacuaton", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000054", "name": "genetics", "label_pt": "genetics", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000055", "name": "gills", "label_pt": "gills", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000056", "name": "grow_out", "label_pt": "grow out", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000057", "name": "growth", "label_pt": "growth", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000058", "name": "gut_microbiota", "label_pt": "gut microbiota", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000059", "name": "hardness", "label_pt": "hardness", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000060", "name": "health", "label_pt": "health", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000061", "name": "heat", "label_pt": "heat", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000062", "name": "heat_stress", "label_pt": "heat stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000063", "name": "heat_tolerance", "label_pt": "heat tolerance", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000064", "name": "hepatic_proteome", "label_pt": "hepatic proteome", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000065", "name": "hypoxia", "label_pt": "hypoxia", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000066", "name": "ideal_protein", "label_pt": "ideal protein", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000067", "name": "immune_challenge", "label_pt": "immune challenge", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000068", "name": "individual_variation", "label_pt": "individual variation", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000069", "name": "intestinal_morphology", "label_pt": "intestinal morphology", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000070", "name": "inulin", "label_pt": "inulin", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000071", "name": "ionocytes", "label_pt": "ionocytes", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000072", "name": "ions", "label_pt": "ions", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000073", "name": "juveniles", "label_pt": "juveniles", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000074", "name": "liver_health", "label_pt": "liver health", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000075", "name": "lysine", "label_pt": "lysine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000076", "name": "macronutrients", "label_pt": "macronutrients", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000077", "name": "meta_analysis", "label_pt": "meta analysis", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000078", "name": "metabolic_depression", "label_pt": "metabolic depression", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000079", "name": "metabolic_scope", "label_pt": "metabolic scope", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000080", "name": "metabolism", "label_pt": "metabolism", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000081", "name": "methemoglobin", "label_pt": "methemoglobin", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000082", "name": "methionine", "label_pt": "methionine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000083", "name": "methodology", "label_pt": "methodology", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000084", "name": "microbiome", "label_pt": "microbiome", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000085", "name": "microbiota", "label_pt": "microbiota", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000086", "name": "muscle_health", "label_pt": "muscle health", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000087", "name": "muscle_metabolism", "label_pt": "muscle metabolism", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000088", "name": "nano_selenium", "label_pt": "nano selenium", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000089", "name": "nano_spirulina", "label_pt": "nano spirulina", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000090", "name": "nanomaterials", "label_pt": "nanomaterials", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000091", "name": "natural_food", "label_pt": "natural food", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000092", "name": "nitrite", "label_pt": "nitrite", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000093", "name": "nitrogen_excretion", "label_pt": "nitrogen excretion", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000094", "name": "nutrient_partitioning", "label_pt": "nutrient partitioning", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000095", "name": "nutritional_programming", "label_pt": "nutritional programming", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000096", "name": "osmoregulation", "label_pt": "osmoregulation", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000097", "name": "oxygen_consumption", "label_pt": "oxygen consumption", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000098", "name": "phase_feeding", "label_pt": "phase feeding", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000099", "name": "phosphorus", "label_pt": "phosphorus", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000100", "name": "processing", "label_pt": "processing", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000101", "name": "protein_energy", "label_pt": "protein energy", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000102", "name": "protein_replacement", "label_pt": "protein replacement", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000103", "name": "refeeding", "label_pt": "refeeding", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000104", "name": "review", "label_pt": "review", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000105", "name": "salinity", "label_pt": "salinity", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000106", "name": "salinity_stress", "label_pt": "salinity stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000107", "name": "selenium", "label_pt": "selenium", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000108", "name": "spirulina", "label_pt": "spirulina", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000109", "name": "stocking_density", "label_pt": "stocking density", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000110", "name": "strain", "label_pt": "strain", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000111", "name": "stress", "label_pt": "stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000112", "name": "swimming", "label_pt": "swimming", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000113", "name": "swimming_performance", "label_pt": "swimming performance", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000114", "name": "temperature", "label_pt": "temperature", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000115", "name": "threonine", "label_pt": "threonine", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000116", "name": "tilapia", "label_pt": "tilapia", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000117", "name": "tilapia_nutrition", "label_pt": "tilapia nutrition", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000118", "name": "toxicant_stress", "label_pt": "toxicant stress", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000119", "name": "transcriptome", "label_pt": "transcriptome", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000120", "name": "tryptophan", "label_pt": "tryptophan", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000121", "name": "unionized_ammonia", "label_pt": "unionized ammonia", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000122", "name": "vitamin_c", "label_pt": "vitamin c", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000123", "name": "vitamin_e", "label_pt": "vitamin e", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000124", "name": "water_exchange", "label_pt": "water exchange", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000125", "name": "water_hardness", "label_pt": "water hardness", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000126", "name": "welfare", "label_pt": "welfare", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000127", "name": "zinc", "label_pt": "zinc", "definition_status": "placeholder", "validation_state": "needs_review"}
+{"concept_id": "CONCEPT-000128", "name": "inorganic_carbon", "definition": "inorganic carbon", "topics": ["cultivo-spirulina"], "round_ids": ["ROUND-0008"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000129", "name": "ph_control", "definition": "ph control", "topics": ["cultivo-spirulina"], "round_ids": ["ROUND-0008"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000130", "name": "light_dark_cycle", "definition": "light dark cycle", "topics": ["cultivo-spirulina"], "round_ids": ["ROUND-0008"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000131", "name": "nitrogen_source", "definition": "nitrogen source", "topics": ["cultivo-spirulina"], "round_ids": ["ROUND-0008"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000132", "name": "digestate_variability", "definition": "digestate variability", "topics": ["digestato-recuperacao-nutrientes"], "round_ids": ["ROUND-0009"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000133", "name": "free_ammonia", "definition": "free ammonia", "topics": ["digestato-recuperacao-nutrientes"], "round_ids": ["ROUND-0009"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000134", "name": "selective_pretreatment", "definition": "selective pretreatment", "topics": ["digestato-recuperacao-nutrientes"], "round_ids": ["ROUND-0009"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000135", "name": "nutrient_mass_balance", "definition": "nutrient mass balance", "topics": ["digestato-recuperacao-nutrientes"], "round_ids": ["ROUND-0009"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000136", "name": "submergence_ratio", "definition": "submergence ratio", "topics": ["airlifts-hidraulica"], "round_ids": ["ROUND-0010"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000137", "name": "void_fraction", "definition": "void fraction", "topics": ["airlifts-hidraulica"], "round_ids": ["ROUND-0010"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000138", "name": "gas_liquid_slip", "definition": "gas liquid slip", "topics": ["airlifts-hidraulica"], "round_ids": ["ROUND-0010"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000139", "name": "static_lift", "definition": "static lift", "topics": ["airlifts-hidraulica"], "round_ids": ["ROUND-0010"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000140", "name": "flue_gas_speciation", "definition": "flue gas speciation", "topics": ["co2-gases-combustao"], "round_ids": ["ROUND-0011"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000141", "name": "nox_sox_toxicity", "definition": "nox sox toxicity", "topics": ["co2-gases-combustao"], "round_ids": ["ROUND-0011"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000142", "name": "heavy_metal_partition", "definition": "heavy metal partition", "topics": ["co2-gases-combustao"], "round_ids": ["ROUND-0011"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000143", "name": "biological_co2_fixation", "definition": "biological co2 fixation", "topics": ["co2-gases-combustao"], "round_ids": ["ROUND-0011"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000144", "name": "sensor_drift", "definition": "sensor drift", "topics": ["sensores-automacao"], "round_ids": ["ROUND-0012"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000145", "name": "edge_control", "definition": "edge control", "topics": ["sensores-automacao"], "round_ids": ["ROUND-0012"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000146", "name": "fail_safe_state", "definition": "fail safe state", "topics": ["sensores-automacao"], "round_ids": ["ROUND-0012"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000147", "name": "data_quality", "definition": "data quality", "topics": ["sensores-automacao"], "round_ids": ["ROUND-0012"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000148", "name": "fuel_preference", "definition": "fuel preference", "topics": ["metabolismo-fisiologia-nutricional"], "round_ids": ["ROUND-0013"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000149", "name": "postprandial_metabolism", "definition": "postprandial metabolism", "topics": ["metabolismo-fisiologia-nutricional"], "round_ids": ["ROUND-0013"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000150", "name": "nutritional_programming", "definition": "nutritional programming", "topics": ["metabolismo-fisiologia-nutricional"], "round_ids": ["ROUND-0013"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000151", "name": "hepatic_lipid_accumulation", "definition": "hepatic lipid accumulation", "topics": ["metabolismo-fisiologia-nutricional"], "round_ids": ["ROUND-0013"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000152", "name": "intestinal_segmentation", "definition": "intestinal segmentation", "topics": ["digestao-absorcao-transportadores"], "round_ids": ["ROUND-0014"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000153", "name": "peptide_transporters", "definition": "peptide transporters", "topics": ["digestao-absorcao-transportadores"], "round_ids": ["ROUND-0014"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000154", "name": "chrononutrition", "definition": "chrononutrition", "topics": ["digestao-absorcao-transportadores"], "round_ids": ["ROUND-0014"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000155", "name": "electrolyte_balance", "definition": "electrolyte balance", "topics": ["digestao-absorcao-transportadores"], "round_ids": ["ROUND-0014"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000156", "name": "ideal_amino_acid_profile", "definition": "ideal amino acid profile", "topics": ["proteina-aminoacidos"], "round_ids": ["ROUND-0015"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000157", "name": "nonessential_amino_acids", "definition": "nonessential amino acids", "topics": ["proteina-aminoacidos"], "round_ids": ["ROUND-0015"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000158", "name": "bcaa_antagonism", "definition": "bcaa antagonism", "topics": ["proteina-aminoacidos"], "round_ids": ["ROUND-0015"], "validation_state": "ai_extracted"}
+{"concept_id": "CONCEPT-000159", "name": "functional_amino_acids", "definition": "functional amino acids", "topics": ["proteina-aminoacidos"], "round_ids": ["ROUND-0015"], "validation_state": "ai_extracted"}

@@ -1,0 +1,3419 @@
+[
+  {
+    "id": "SRC-000001",
+    "type": "article-journal",
+    "title": "Amino Acid Requirements for Nile Tilapia: An Update",
+    "author": [
+      {
+        "literal": "Furuya, W. M."
+      },
+      {
+        "literal": "da Cruz, T. P."
+      },
+      {
+        "literal": "Gatlin, D. M. III"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.3390/ani13050900"
+  },
+  {
+    "id": "SRC-000002",
+    "type": "article-journal",
+    "title": "Functional amino acids in fish nutrition, health and welfare",
+    "author": [
+      {
+        "literal": "Andersen, S. M."
+      },
+      {
+        "literal": "Waagbø, R."
+      },
+      {
+        "literal": "Espe, M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.2741/757"
+  },
+  {
+    "id": "SRC-000003",
+    "type": "article-journal",
+    "title": "Nutritional physiology",
+    "author": [
+      {
+        "literal": "Small, B. C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/B978-0-12-819587-1.00007-0"
+  },
+  {
+    "id": "SRC-000004",
+    "type": "article-journal",
+    "title": "Fish digestive physiology",
+    "author": [
+      {
+        "literal": "Kumar, V. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1016/B978-0-323-90873-3.00005-1"
+  },
+  {
+    "id": "SRC-000005",
+    "type": "article-journal",
+    "title": "Advances in the Effects of Dietary Macronutrients on the Gut Microbiota of Tilapia (Oreochromis spp.)",
+    "author": [
+      {
+        "literal": "Ou, W. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.3390/microorganisms12030543"
+  },
+  {
+    "id": "SRC-000006",
+    "type": "article-journal",
+    "title": "Nutritional programming in Nile tilapia: Effect of low dietary protein on growth and the intestinal microbiome and transcriptome",
+    "author": [
+      {
+        "literal": "Deck, C. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pone.0292431"
+  },
+  {
+    "id": "SRC-000007",
+    "type": "article-journal",
+    "title": "Mechanisms underlying differential utilization of carbohydrates from diverse structures and sources in Nile tilapia: Insights from glycolipid metabolism, protein deposition and liver health",
+    "author": [
+      {
+        "literal": "Liu, M.-T. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2026.111187"
+  },
+  {
+    "id": "SRC-000008",
+    "type": "article-journal",
+    "title": "Effects of refeeding with low- or high-carbohydrate diets on intermediary carbohydrate metabolism in juvenile and adult Nile tilapia",
+    "author": [
+      {
+        "literal": "Thongchaitriwat, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.animal.2024.101334"
+  },
+  {
+    "id": "SRC-000009",
+    "type": "article-journal",
+    "title": "Effects of dietary lipid sources on hepatic nutritive contents, fatty acid composition and proteome of Nile tilapia",
+    "author": [
+      {
+        "literal": "Boonanuntanasarn, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jprot.2018.09.003"
+  },
+  {
+    "id": "SRC-000010",
+    "type": "article-journal",
+    "title": "Mitigation of cold stress in Nile tilapia through dietary lipids supplementation: a preliminary network meta-analysis",
+    "author": [
+      {
+        "literal": "Olowe, O. S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-023-01217-1"
+  },
+  {
+    "id": "SRC-000011",
+    "type": "article-journal",
+    "title": "Amino acid requirements for growth of Nile tilapia",
+    "author": [
+      {
+        "literal": "Santiago, C. B."
+      },
+      {
+        "literal": "Lovell, R. T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "DOI": "10.1093/jn/118.12.1540"
+  },
+  {
+    "id": "SRC-000012",
+    "type": "article-journal",
+    "title": "Revaluating the dietary methionine requirements in an improved strain of Nile tilapia",
+    "author": [
+      {
+        "literal": "Yossa, R."
+      },
+      {
+        "literal": "Ahmad Fatan, N."
+      },
+      {
+        "literal": "Palanivelu, K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.heliyon.2023.e14376"
+  },
+  {
+    "id": "SRC-000013",
+    "type": "article-journal",
+    "title": "Comparative estimation of the lysine requirements in two generations of improved strain of Nile tilapia at the grow-out stage",
+    "author": [
+      {
+        "literal": "Fatan, N. A."
+      },
+      {
+        "literal": "Sivajothy, K."
+      },
+      {
+        "literal": "Yossa, R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.heliyon.2023.e17221"
+  },
+  {
+    "id": "SRC-000014",
+    "type": "article-journal",
+    "title": "Digestible lysine requirement of Nile tilapia fingerlings fed arginine-to-lysine-balanced diets",
+    "author": [
+      {
+        "literal": "Furuya, W. M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982012000300003"
+  },
+  {
+    "id": "SRC-000015",
+    "type": "article-journal",
+    "title": "Dietary threonine requirement of juvenile Nile tilapia, Oreochromis niloticus",
+    "author": [
+      {
+        "literal": "Yue, Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10499-014-9759-5"
+  },
+  {
+    "id": "SRC-000016",
+    "type": "article-journal",
+    "title": "Digestible threonine requirement of Nile tilapia fingerlings using ideal protein concept",
+    "author": [
+      {
+        "literal": "Bomfim, M. A. D. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982008001200001"
+  },
+  {
+    "id": "SRC-000017",
+    "type": "article-journal",
+    "title": "Total and available tryptophan requirement of Nile tilapia, Oreochromis niloticus, fingerlings",
+    "author": [
+      {
+        "literal": "Zaminhan, M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1111/anu.12792"
+  },
+  {
+    "id": "SRC-000018",
+    "type": "article-journal",
+    "title": "Metabolic responses of juvenile GIFT strain of Nile tilapia to dietary L-tryptophan supplementation",
+    "author": [
+      {
+        "literal": "Prabu, E. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1111/anu.13122"
+  },
+  {
+    "id": "SRC-000019",
+    "type": "article-journal",
+    "title": "Dietary L-tryptophan supplementation alleviates ammonia-induced stress in Nile tilapia fingerlings",
+    "author": [
+      {
+        "literal": "Mohammady, E. Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41598-025-29133-9"
+  },
+  {
+    "id": "SRC-000020",
+    "type": "article-journal",
+    "title": "Interactive effects of protein and energy intake on nutrient partitioning and growth in Nile tilapia",
+    "author": [
+      {
+        "literal": "Konnert, G. D. P. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.animal.2022.100494"
+  },
+  {
+    "id": "SRC-000021",
+    "type": "article-journal",
+    "title": "The effects of temperature and swimming speed on instantaneous fuel use and nitrogenous waste excretion of the Nile tilapia",
+    "author": [
+      {
+        "literal": "Alsop, D. H."
+      },
+      {
+        "literal": "Kieffer, J. D."
+      },
+      {
+        "literal": "Wood, C. M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "DOI": "10.1086/316686"
+  },
+  {
+    "id": "SRC-000022",
+    "type": "article-journal",
+    "title": "True and apparent digestibility of protein and amino acids of feed in Nile tilapia",
+    "author": [
+      {
+        "literal": "Ribeiro et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982011000500001"
+  },
+  {
+    "id": "SRC-000023",
+    "type": "article-journal",
+    "title": "Apparent and true digestibility of protein and amino acid in feedstuffs used in Nile Tilapia feed as determined by the technique of dissection",
+    "author": [
+      {
+        "literal": "Ribeiro et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982012000500001"
+  },
+  {
+    "id": "SRC-000024",
+    "type": "article-journal",
+    "title": "Available phosphorus requirement of Nile tilapia (35 to 100 g)",
+    "author": [
+      {
+        "literal": "Furuya, W. M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982008000600001"
+  },
+  {
+    "id": "SRC-000025",
+    "type": "article-journal",
+    "title": "Available phosphorus requirements of juvenile Nile tilapia",
+    "author": [
+      {
+        "literal": "Furuya, W. M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1590/S1516-35982008000900001"
+  },
+  {
+    "id": "SRC-000026",
+    "type": "article-journal",
+    "title": "Exigência dietética de fósforo na alimentação por fases da tilápia do Nilo",
+    "author": [
+      {
+        "literal": "Quintero-Pinto, L. G. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.18265/1517-0306a2021id6625"
+  },
+  {
+    "id": "SRC-000027",
+    "type": "article-journal",
+    "title": "Dietary zinc requirement of adult Nile tilapia fed semi-purified diets, and effects on tissue mineral composition and antioxidant responses",
+    "author": [
+      {
+        "literal": "Huang, F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2015.01.018"
+  },
+  {
+    "id": "SRC-000028",
+    "type": "article-journal",
+    "title": "Improving Heat Resistance of Nile Tilapia by Dietary Zinc Supplementation",
+    "author": [
+      {
+        "literal": "Yang, Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1155/2022/6323789"
+  },
+  {
+    "id": "SRC-000029",
+    "type": "article-journal",
+    "title": "Effects of supplementation with different zinc-based products on the growth and health of Nile tilapia",
+    "author": [
+      {
+        "literal": "Silva, V. F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2024.109534"
+  },
+  {
+    "id": "SRC-000030",
+    "type": "article-journal",
+    "title": "Responses to graded levels of zinc amino acid complex in Nile tilapia",
+    "author": [
+      {
+        "literal": "Lemos, C. H. P. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11259-023-10278-9"
+  },
+  {
+    "id": "SRC-000031",
+    "type": "article-journal",
+    "title": "Optimum dietary sources and levels of selenium improve growth, antioxidant status, and disease resistance: re-evaluation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Wangkahart, E. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2021.12.003"
+  },
+  {
+    "id": "SRC-000032",
+    "type": "article-journal",
+    "title": "A Comparison of the Beneficial Effects of Inorganic, Organic, and Elemental Nano-selenium on Nile Tilapia",
+    "author": [
+      {
+        "literal": "Ghaniem, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1007/s12011-021-03075-5"
+  },
+  {
+    "id": "SRC-000033",
+    "type": "article-journal",
+    "title": "Expression of genes related to antioxidant activity in Nile tilapia kept under salinity stress and fed diets containing different levels of vitamin C",
+    "author": [
+      {
+        "literal": "Vieira, C. A. S. C. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1080/15287394.2017.1401968"
+  },
+  {
+    "id": "SRC-000034",
+    "type": "article-journal",
+    "title": "Vitamin E supplementation in diet ameliorates growth of Nile tilapia by upgrading muscle health",
+    "author": [
+      {
+        "literal": "Rohani, M. F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.sjbs.2023.103558"
+  },
+  {
+    "id": "SRC-000035",
+    "type": "article-journal",
+    "title": "Combined effects of zinc and vitamin E supplementation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Rohani et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1007/s12011-021-03001-9"
+  },
+  {
+    "id": "SRC-000036",
+    "type": "article-journal",
+    "title": "Nano-selenium and vitamin C supplementation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Dawood et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11356-020-07651-5"
+  },
+  {
+    "id": "SRC-000037",
+    "type": "article-journal",
+    "title": "Nano-selenium and vitamin E supplementation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Dawood et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1007/s12011-019-01857-6"
+  },
+  {
+    "id": "SRC-000038",
+    "type": "article-journal",
+    "title": "Inulin and vitamin C effects on growth, immunity and disease resistance of Nile tilapia",
+    "author": [
+      {
+        "literal": "Ibrahem et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2010.03.004"
+  },
+  {
+    "id": "SRC-000039",
+    "type": "article-journal",
+    "title": "Principles and Patterns of Osmoregulation and Euryhalinity in Fishes",
+    "author": [
+      {
+        "literal": "Kültz, D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/B978-0-12-396951-4.00001-3"
+  },
+  {
+    "id": "SRC-000040",
+    "type": "article-journal",
+    "title": "Mechanism of osmoregulatory adaptation in tilapia",
+    "author": [
+      {
+        "literal": "Yan, B."
+      },
+      {
+        "literal": "Wang, Z.-H."
+      },
+      {
+        "literal": "Zhao, J.-L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11033-012-2133-7"
+  },
+  {
+    "id": "SRC-000041",
+    "type": "article-journal",
+    "title": "New insights into fish ion regulation and mitochondrion-rich cells",
+    "author": [
+      {
+        "literal": "Hwang, P.-P."
+      },
+      {
+        "literal": "Lee, T.-H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpa.2007.06.416"
+  },
+  {
+    "id": "SRC-000042",
+    "type": "article-journal",
+    "title": "Physiological and ion changes of Nile tilapia under the effect of salinity stress",
+    "author": [
+      {
+        "literal": "Dawood, M. A. O. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aqrep.2020.100567"
+  },
+  {
+    "id": "SRC-000043",
+    "type": "article-journal",
+    "title": "Salinity and diet composition affect digestibility and intestinal morphology in Nile tilapia",
+    "author": [
+      {
+        "literal": "Tran, K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2016.11.037"
+  },
+  {
+    "id": "SRC-000044",
+    "type": "article-journal",
+    "title": "Combined effects of water salinity and ammonia exposure on the antioxidative status, serum biochemistry, and immunity of Nile tilapia",
+    "author": [
+      {
+        "literal": "Dawood, M. A. O. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-023-01267-5"
+  },
+  {
+    "id": "SRC-000045",
+    "type": "article-journal",
+    "title": "Multifaceted stress response in Nile tilapia fingerlings: integrative analysis of salinity, ammonia, and stocking density effects on growth, physiology, and gene expression",
+    "author": [
+      {
+        "literal": "Metwaly, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-025-01462-6"
+  },
+  {
+    "id": "SRC-000046",
+    "type": "article-journal",
+    "title": "Nile tilapia show high tolerance to acute ammonia exposure but lose metabolic scope during prolonged exposure at low concentration",
+    "author": [
+      {
+        "literal": "Gyamfi, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquatox.2024.106932"
+  },
+  {
+    "id": "SRC-000047",
+    "type": "article-journal",
+    "title": "Un-ionized Ammonia Exposure in Nile Tilapia: Toxicity, Stress Response, and Susceptibility to Streptococcus agalactiae",
+    "author": [
+      {
+        "literal": "Evans, J. J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1577/A05-032.1"
+  },
+  {
+    "id": "SRC-000048",
+    "type": "article-journal",
+    "title": "Toxicity of Nitrite to Nile Tilapia: Effect of Fish Size and Environmental Chloride",
+    "author": [
+      {
+        "literal": "Atwood, H. L. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "DOI": "10.1577/1548-8454(2001)063<0049:TONTNT>2.0.CO;2"
+  },
+  {
+    "id": "SRC-000049",
+    "type": "article-journal",
+    "title": "Acute toxicity of nitrite on tilapia at different external chloride concentrations",
+    "author": [
+      {
+        "literal": "Wang, Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-005-5744-2"
+  },
+  {
+    "id": "SRC-000050",
+    "type": "article-journal",
+    "title": "Long-term exposure to calcium, magnesium and sodium ions associated with water hardness in Nile tilapia",
+    "author": [
+      {
+        "literal": "Hassanen et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-025-01532-9"
+  },
+  {
+    "id": "SRC-000051",
+    "type": "article-journal",
+    "title": "Calcium hardness to total alkalinity ratios in Nile tilapia culture systems",
+    "author": [
+      {
+        "literal": "Cavalcante et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.4025/actascitechnol.v36i1.18995"
+  },
+  {
+    "id": "SRC-000052",
+    "type": "article-journal",
+    "title": "Effects of isolated or combined increases in alkalinity and hardness on juvenile Nile tilapia",
+    "author": [
+      {
+        "literal": "Cavalcante et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.4025/actascitechnol.v34i2.12003"
+  },
+  {
+    "id": "SRC-000053",
+    "type": "article-journal",
+    "title": "Developmental changes in oxygen consumption and hypoxia tolerance in the heat and hypoxia-adapted Tabasco line of Nile tilapia, with a survey of the metabolic literature for Oreochromis",
+    "author": [
+      {
+        "literal": "Burggren, W. W. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1111/jfb.13945"
+  },
+  {
+    "id": "SRC-000054",
+    "type": "article-journal",
+    "title": "Hypoxia tolerance and metabolic coping strategies in Oreochromis niloticus",
+    "author": [
+      {
+        "literal": "Bergstedt, J. H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpa.2021.110956"
+  },
+  {
+    "id": "SRC-000055",
+    "type": "article-journal",
+    "title": "Effects of environmental hypoxia on cardiac energy metabolism and performance in tilapia",
+    "author": [
+      {
+        "literal": "Speers-Roesch, B. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1152/ajpregu.00418.2009"
+  },
+  {
+    "id": "SRC-000056",
+    "type": "article-journal",
+    "title": "Relatedness of hypoxia and hyperthermia tolerances in the Nile tilapia and their relationships with cardiac and gill traits",
+    "author": [
+      {
+        "literal": "Akrokoh, J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpa.2024.111648"
+  },
+  {
+    "id": "SRC-000057",
+    "type": "article-journal",
+    "title": "Acute hyperthermia and hypoxia tolerance of two improved strains of Nile tilapia",
+    "author": [
+      {
+        "literal": "Obirikorang, K. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1007/s44154-023-00099-w"
+  },
+  {
+    "id": "SRC-000058",
+    "type": "article-journal",
+    "title": "The cardiorespiratory response of Atlantic salmon and Nile tilapia to similar acute thermal and hypoxic challenges: the complete story",
+    "author": [
+      {
+        "literal": "Porter, E. S."
+      },
+      {
+        "literal": "Gamperl, A. K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1152/ajpregu.00116.2026"
+  },
+  {
+    "id": "SRC-000059",
+    "type": "article-journal",
+    "title": "Effects of exercise training on carbohydrate and lipid catabolism in the swimming muscles of Nile tilapia",
+    "author": [
+      {
+        "literal": "Li, D. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1111/jpn.12300"
+  },
+  {
+    "id": "SRC-000060",
+    "type": "article-journal",
+    "title": "Growth Performance of Tilapia Juveniles Oreochromis niloticus Reared in Two Sustained Swimming Speeds and Two Stocking Densities",
+    "author": [
+      {
+        "literal": "Albeláez-Rojas, G. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1590/1678-4324-2024220239"
+  },
+  {
+    "id": "SRC-000061",
+    "type": "article-journal",
+    "title": "Effects of water flow rates on growth and welfare of Nile tilapia reared in a recirculating aquaculture system",
+    "author": [
+      {
+        "literal": "Obirikorang, K. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10499-019-00342-0"
+  },
+  {
+    "id": "SRC-000062",
+    "type": "article-journal",
+    "title": "Feed Digestion, Growth and Disease Prevalence in Nile Tilapia Cultured at Different Water Exchange Rates in a Recirculating Aquaculture System",
+    "author": [
+      {
+        "literal": "Obirikorang, K. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.4194/AQUAST565"
+  },
+  {
+    "id": "SRC-000063",
+    "type": "article-journal",
+    "title": "Heritable variation in swimming performance in Nile tilapia and negative genetic correlations with growth and harvest weight",
+    "author": [
+      {
+        "literal": "Mengistu, S. B. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41598-021-90418-w"
+  },
+  {
+    "id": "SRC-000064",
+    "type": "article-journal",
+    "title": "Quantitative trait loci controlling swimming performance and their effect on growth in Nile tilapia",
+    "author": [
+      {
+        "literal": "Yu, X. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2022.738522"
+  },
+  {
+    "id": "SRC-000065",
+    "type": "article-journal",
+    "title": "Temperature and feeding frequency: interactions with growth, immune response, and water quality in juvenile Nile tilapia",
+    "author": [
+      {
+        "literal": "Hamed, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12917-024-04366-4"
+  },
+  {
+    "id": "SRC-000066",
+    "type": "article-journal",
+    "title": "Effects of feeding frequency on growth performance and digestive enzyme activity of sex-reversed Nile tilapia",
+    "author": [
+      {
+        "literal": "Thongprajukaew, K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.anres.2017.04.005"
+  },
+  {
+    "id": "SRC-000067",
+    "type": "article-journal",
+    "title": "Effect of feeding frequency on gastric evacuation and the return of appetite in tilapia Oreochromis niloticus",
+    "author": [
+      {
+        "literal": "Riche, M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2003.12.012"
+  },
+  {
+    "id": "SRC-000068",
+    "type": "article-journal",
+    "title": "Feed intake, growth and metabolism of Nile tilapia in relation to dissolved oxygen concentration",
+    "author": [
+      {
+        "literal": "Tran-Duy, A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1111/j.1365-2109.2011.02882.x"
+  },
+  {
+    "id": "SRC-000069",
+    "type": "article-journal",
+    "title": "Effects of weekly feeding frequency and previous ration restriction on the compensatory growth and body composition of Nile tilapia fingerlings",
+    "author": [
+      {
+        "literal": "Daudpota, A. M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ejar.2016.06.004"
+  },
+  {
+    "id": "SRC-000070",
+    "type": "article-journal",
+    "title": "Compensatory growth of Nile tilapia subjected to cyclic periods of feed restriction and feeding in a biofloc system",
+    "author": [
+      {
+        "literal": "Gallardo-Collí, A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1111/are.14530"
+  },
+  {
+    "id": "SRC-000071",
+    "type": "article-journal",
+    "title": "Interactive effects of cyclical fasting, refeeding, and dietary protein regimes on the growth performance, blood health, and intestinal histology of Nile tilapia",
+    "author": [
+      {
+        "literal": "Abdel-Tawwab et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2023.739620"
+  },
+  {
+    "id": "SRC-000072",
+    "type": "article-journal",
+    "title": "Feeding rates affect growth, metabolism and oxidative status of Nile tilapia rearing in a biofloc system",
+    "author": [
+      {
+        "literal": "Villes, V. S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11250-024-04042-7"
+  },
+  {
+    "id": "SRC-000073",
+    "type": "article-journal",
+    "title": "Feeding frequency affect feed utilization of tilapia under biofloc system condition during nursery phase",
+    "author": [
+      {
+        "literal": "Unknown authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "PII:S2352513421000417"
+  },
+  {
+    "id": "SRC-000074",
+    "type": "article-journal",
+    "title": "The biofloc technology in indoor tanks: Water quality, biofloc composition, and growth and welfare of Nile tilapia",
+    "author": [
+      {
+        "literal": "Azim, M. E."
+      },
+      {
+        "literal": "Little, D. C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2008.06.036"
+  },
+  {
+    "id": "SRC-000075",
+    "type": "article-journal",
+    "title": "Can individual feed conversion ratio at commercial size be predicted from juvenile performance in individually reared Nile tilapia?",
+    "author": [
+      {
+        "literal": "de Verdal, H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aqrep.2020.100349"
+  },
+  {
+    "id": "SRC-000076",
+    "type": "article-journal",
+    "title": "Impact of a divergent selective breeding programme on individual feed conversion ratio in Nile tilapia measured in groups by video-recording",
+    "author": [
+      {
+        "literal": "de Verdal, H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2021.737572"
+  },
+  {
+    "id": "SRC-000077",
+    "type": "article-journal",
+    "title": "Effect of Spirulina Meal Supplementation on Growth Performance and Feed Utilization in Fish and Shrimp: A Meta-Analysis",
+    "author": [
+      {
+        "literal": "Lu, J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1155/2022/8517733"
+  },
+  {
+    "id": "SRC-000078",
+    "type": "report",
+    "title": "Benefits of the microalgae Spirulina and Schizochytrium in fish nutrition: a meta-analysis",
+    "author": [
+      {
+        "literal": "Sarker, P. K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "note": "PMID:36750713"
+  },
+  {
+    "id": "SRC-000079",
+    "type": "article-journal",
+    "title": "Toward sustainable food systems: can spirulina (Arthrospira platensis) become a sustainable source of protein to enhance the nutritional benefits of cultured Nile tilapia?",
+    "author": [
+      {
+        "literal": "Soma, K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.3389/fsufs.2024.1283150"
+  },
+  {
+    "id": "SRC-000080",
+    "type": "article-journal",
+    "title": "Effect of Spirulina platensis on growth, hematological, biochemical, and immunological parameters of Nile tilapia",
+    "author": [
+      {
+        "literal": "Unknown authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11250-023-03690-5"
+  },
+  {
+    "id": "SRC-000081",
+    "type": "article-journal",
+    "title": "Spirulina supplementation improves growth performance, feed utilization, immune response, and relieves oxidative stress in Nile tilapia challenged with Pseudomonas fluorescens",
+    "author": [
+      {
+        "literal": "Mahmoud, M. M. A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2017.11.006"
+  },
+  {
+    "id": "SRC-000082",
+    "type": "article-journal",
+    "title": "Role of dietary Spirulina platensis and betaine supplementation on growth, hematological, serum biochemical parameters, antioxidant status, immune responses, and disease resistance in Nile tilapia",
+    "author": [
+      {
+        "literal": "Awad, L. Z. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fsi.2022.05.040"
+  },
+  {
+    "id": "SRC-000083",
+    "type": "article-journal",
+    "title": "Nano spirulina dietary supplementation augments growth, antioxidative and immunological reactions, digestion, and protection of Nile tilapia against Aeromonas veronii and physical stressors",
+    "author": [
+      {
+        "literal": "Elabd, H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-020-00864-y"
+  },
+  {
+    "id": "SRC-000084",
+    "type": "article-journal",
+    "title": "The effects of dietary Spirulina platensis or curcumin nanoparticles on performance, body composition, blood biochemistry, digestive enzymes, antioxidant and immune activities of Oreochromis niloticus fingerlings",
+    "author": [
+      {
+        "literal": "Abdo et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12917-024-04058-z"
+  },
+  {
+    "id": "SRC-000085",
+    "type": "article-journal",
+    "title": "Dietary spirulina mitigated the adverse effects of imidacloprid insecticide on growth, haemato-biochemical, antioxidant, and immune responses of Nile tilapia",
+    "author": [
+      {
+        "literal": "Abdel-Tawwab, M. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpc.2021.109067"
+  },
+  {
+    "id": "SRC-000086",
+    "type": "article-journal",
+    "title": "Overview on the role of dietary Spirulina platensis on immune responses against Edwardsiellosis among Oreochromis niloticus fish farms",
+    "author": [
+      {
+        "literal": "Unknown authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12917-024-04131-7"
+  },
+  {
+    "id": "SRC-000087",
+    "type": "article-journal",
+    "title": "Impact of Arthrospira maxima Feed Supplementation on Gut Microbiota and Growth Performance of Tilapia Fry",
+    "author": [
+      {
+        "literal": "Unknown authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.3390/fishes9100374"
+  },
+  {
+    "id": "SRC-000088",
+    "type": "report",
+    "title": "Spirulina (Arthrospira), as feed additive in finfish and shellfish aquaculture",
+    "author": [
+      {
+        "literal": "Unknown authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "PII:S2468550X25000875"
+  },
+  {
+    "id": "SRC-000089",
+    "type": "report",
+    "title": "A review on culture, production and use of spirulina as food for humans and feeds for domestic animals and fish",
+    "author": [
+      {
+        "literal": "Habib, M.A.B."
+      },
+      {
+        "literal": "Parvin, M."
+      },
+      {
+        "literal": "Huntington, T.C."
+      },
+      {
+        "literal": "Hasan, M.R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "note": "FAO Fisheries and Aquaculture Circular No. 1034"
+  },
+  {
+    "id": "SRC-000090",
+    "type": "article-journal",
+    "title": "Tendencies Affecting the Growth and Cultivation of Genus Spirulina: An Investigative Review on Current Trends",
+    "author": [
+      {
+        "literal": "AlFadhly, N.K.Z. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.3390/plants11223063"
+  },
+  {
+    "id": "SRC-000091",
+    "type": "article-journal",
+    "title": "Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+    "author": [
+      {
+        "literal": "Delrue, F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.3390/fermentation3040059"
+  },
+  {
+    "id": "SRC-000092",
+    "type": "article-journal",
+    "title": "Batch and fed-batch uptake of carbon dioxide by Spirulina platensis",
+    "author": [
+      {
+        "literal": "Binaghi, L."
+      },
+      {
+        "literal": "Del Borghi, A."
+      },
+      {
+        "literal": "Lodi, A."
+      },
+      {
+        "literal": "Converti, A."
+      },
+      {
+        "literal": "Del Borghi, M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "DOI": "10.1016/S0032-9592(03)00003-7"
+  },
+  {
+    "id": "SRC-000093",
+    "type": "article-journal",
+    "title": "Carbon Mass Balance in Arthrospira platensis Culture with Medium Recycle and High CO2 Supply",
+    "author": [
+      {
+        "literal": "Kishi, M."
+      },
+      {
+        "literal": "Yamada, Y."
+      },
+      {
+        "literal": "Katayama, T."
+      },
+      {
+        "literal": "Matsuyama, T."
+      },
+      {
+        "literal": "Toda, T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.3390/app10010228"
+  },
+  {
+    "id": "SRC-000094",
+    "type": "article-journal",
+    "title": "Automation of pilot-scale open raceway pond: A case study of CO2-fed pH control on Spirulina biomass, protein and phycocyanin production",
+    "author": [
+      {
+        "literal": "Mehar, J."
+      },
+      {
+        "literal": "Shekh, A."
+      },
+      {
+        "literal": "Nethravathy, M.U."
+      },
+      {
+        "literal": "Sarada, R."
+      },
+      {
+        "literal": "Chauhan, V.S."
+      },
+      {
+        "literal": "Mudliar, S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jcou.2019.07.006"
+  },
+  {
+    "id": "SRC-000095",
+    "type": "article-journal",
+    "title": "Response of Arthrospira platensis to different temperatures regarding growth and biochemical composition",
+    "author": [
+      {
+        "literal": "Nghinaunye, T."
+      },
+      {
+        "literal": "Waldeck, P."
+      },
+      {
+        "literal": "Jung, C.G.H."
+      },
+      {
+        "literal": "Küpper, J.-H."
+      },
+      {
+        "literal": "Jung, F."
+      },
+      {
+        "literal": "Braune, S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.3233/CH-238104"
+  },
+  {
+    "id": "SRC-000096",
+    "type": "article-journal",
+    "title": "Influence of light intensity and photoperiod on energy efficiency of biomass and pigment production of Spirulina (Arthrospira platensis)",
+    "author": [
+      {
+        "literal": "Niangoran, N.U.F."
+      },
+      {
+        "literal": "Buso, D."
+      },
+      {
+        "literal": "Zissis, G."
+      },
+      {
+        "literal": "Prudhomme, T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1051/ocl/2021025"
+  },
+  {
+    "id": "SRC-000097",
+    "type": "article-journal",
+    "title": "Enhanced biomass and phycocyanin production of Arthrospira (Spirulina) platensis by a cultivation management strategy: Light intensity and cell concentration",
+    "author": [
+      {
+        "literal": "Chaiklahan, R. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.biortech.2021.126077",
+    "note": "PMID:34601024"
+  },
+  {
+    "id": "SRC-000098",
+    "type": "article-journal",
+    "title": "Optimization of an Alternative Culture Medium for Phycocyanin Production from Arthrospira platensis under Laboratory Conditions",
+    "author": [
+      {
+        "literal": "Balseca, D.A.F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.3390/microorganisms12020363",
+    "note": "PMCID:PMC10893409"
+  },
+  {
+    "id": "SRC-000099",
+    "type": "article-journal",
+    "title": "Anaerobic digestate as a low-cost nutrient source for sustainable microalgae cultivation: A way forward through waste valorization approach",
+    "author": [
+      {
+        "literal": "Chong, C.C."
+      },
+      {
+        "literal": "Cheng, Y.W."
+      },
+      {
+        "literal": "Ishak, S."
+      },
+      {
+        "literal": "Lam, M.K."
+      },
+      {
+        "literal": "Lim, J.W."
+      },
+      {
+        "literal": "Tan, I.S."
+      },
+      {
+        "literal": "Show, P.L."
+      },
+      {
+        "literal": "Lee, K.T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.scitotenv.2021.150070",
+    "note": "PMID:34525689"
+  },
+  {
+    "id": "SRC-000100",
+    "type": "article-journal",
+    "title": "Engineered algal systems for the treatment of anaerobic digestate: A meta-analysis",
+    "author": [
+      {
+        "literal": "Wang, Q."
+      },
+      {
+        "literal": "Higgins, B."
+      },
+      {
+        "literal": "Fallahi, A."
+      },
+      {
+        "literal": "Wilson, A.E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jenvman.2024.120669",
+    "note": "PMID:38520852"
+  },
+  {
+    "id": "SRC-000101",
+    "type": "article-journal",
+    "title": "Digestate as Sustainable Nutrient Source for Microalgae—Challenges and Prospects",
+    "author": [
+      {
+        "literal": "Bauer, L. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.3390/app11031056"
+  },
+  {
+    "id": "SRC-000102",
+    "type": "article-journal",
+    "title": "Attempts to alleviate inhibitory factors of anaerobic digestate for enhanced microalgae cultivation and nutrients removal: A review",
+    "author": [
+      {
+        "literal": "Al-Mallahi, J."
+      },
+      {
+        "literal": "Ishii, K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jenvman.2021.114266",
+    "note": "PMID:34906810"
+  },
+  {
+    "id": "SRC-000103",
+    "type": "article-journal",
+    "title": "Innovative and sustainable cultivation strategy for the production of Spirulina platensis using anaerobic digestates diluted with residual geothermal water",
+    "author": [
+      {
+        "literal": "Leca, M.-A."
+      },
+      {
+        "literal": "Michelena, B."
+      },
+      {
+        "literal": "Castel, L."
+      },
+      {
+        "literal": "Sánchez-Quintero, Á."
+      },
+      {
+        "literal": "Sambusiti, C."
+      },
+      {
+        "literal": "Monlau, F."
+      },
+      {
+        "literal": "Le Guer, Y."
+      },
+      {
+        "literal": "Beigbeder, J.-B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jenvman.2023.118349",
+    "note": "PMID:37406495"
+  },
+  {
+    "id": "SRC-000104",
+    "type": "article-journal",
+    "title": "Treatment and Valorization of Agro-Industrial Anaerobic Digestate Using Activated Carbon Followed by Spirulina platensis Cultivation",
+    "author": [
+      {
+        "literal": "Sánchez-Quintero, Á."
+      },
+      {
+        "literal": "Leca, M.-A."
+      },
+      {
+        "literal": "Bennici, S."
+      },
+      {
+        "literal": "Limousy, L."
+      },
+      {
+        "literal": "Monlau, F."
+      },
+      {
+        "literal": "Beigbeder, J.-B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.3390/su15054571"
+  },
+  {
+    "id": "SRC-000105",
+    "type": "article-journal",
+    "title": "Treating liquid anaerobic digestate using natural zeolite and Arthrospira platensis cyanobacteria: From laboratory to pilot-scale",
+    "author": [
+      {
+        "literal": "Leca, M.-A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ceja.2024.100660"
+  },
+  {
+    "id": "SRC-000106",
+    "type": "article-journal",
+    "title": "Efficient Nitrogen Recovery from Agro-Energy Effluents for Cyanobacteria Cultivation (Spirulina)",
+    "author": [
+      {
+        "literal": "Attene, L."
+      },
+      {
+        "literal": "Deiana, A."
+      },
+      {
+        "literal": "Carucci, A."
+      },
+      {
+        "literal": "De Gioannis, G."
+      },
+      {
+        "literal": "Asunis, F."
+      },
+      {
+        "literal": "Ledda, C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.3390/su15010675"
+  },
+  {
+    "id": "SRC-000107",
+    "type": "article-journal",
+    "title": "Maximizing nutrient recycling from digestate for production of protein-rich microalgae for animal feed application",
+    "author": [
+      {
+        "literal": "Seelam, J.S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.chemosphere.2021.133180",
+    "note": "PMID:34871606"
+  },
+  {
+    "id": "SRC-000108",
+    "type": "article-journal",
+    "title": "Pilot microalgae cultivation using food waste digestate with minimal resource inputs",
+    "author": [
+      {
+        "literal": "Barzee, T.J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "PII:S2589014X22002572"
+  },
+  {
+    "id": "SRC-000109",
+    "type": "article-journal",
+    "title": "Biogas Digestate and Its Electrodialysis Concentrate as Nutrient Sources for Arthrospira platensis Cultivation",
+    "author": [
+      {
+        "literal": "Singer, E. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.3390/bioengineering12050460"
+  },
+  {
+    "id": "SRC-000110",
+    "type": "article-journal",
+    "title": "Pilot-scale cultivation of Arthrospira platensis using anaerobic digestate pretreated with natural zeolite and diluted with geothermal water",
+    "author": [
+      {
+        "literal": "Leca, M.-A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "PII:S0301479725029603"
+  },
+  {
+    "id": "SRC-000111",
+    "type": "article-journal",
+    "title": "Design of airlift pumps for water circulation and aeration in aquaculture",
+    "author": [
+      {
+        "literal": "Parker, N.C."
+      },
+      {
+        "literal": "Suttle, M.A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "DOI": "10.1016/0144-8609(87)90008-2"
+  },
+  {
+    "id": "SRC-000112",
+    "type": "article-journal",
+    "title": "Evaluation of air-lift pump capabilities for water delivery, aeration, and degasification for application to recirculating aquaculture systems",
+    "author": [
+      {
+        "literal": "Loyless, J.C."
+      },
+      {
+        "literal": "Malone, R.F."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.1016/S0144-8609(98)00025-9"
+  },
+  {
+    "id": "SRC-000113",
+    "type": "article-journal",
+    "title": "Water delivery capacity of a vacuum airlift—Application to water recycling in aquaculture systems",
+    "author": [
+      {
+        "literal": "Barrut, B."
+      },
+      {
+        "literal": "Blancheton, J.-P."
+      },
+      {
+        "literal": "Champagne, J.-Y."
+      },
+      {
+        "literal": "Grasmick, A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaeng.2011.12.010"
+  },
+  {
+    "id": "SRC-000114",
+    "type": "article-journal",
+    "title": "Mass transfer efficiency of a vacuum airlift—Application to water recycling in aquaculture systems",
+    "author": [
+      {
+        "literal": "Barrut, B."
+      },
+      {
+        "literal": "Blancheton, J.-P."
+      },
+      {
+        "literal": "Champagne, J.-Y."
+      },
+      {
+        "literal": "Grasmick, A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaeng.2011.10.004"
+  },
+  {
+    "id": "SRC-000115",
+    "type": "article-journal",
+    "title": "Air-lift pumps characteristics under two-phase flow conditions",
+    "author": [
+      {
+        "literal": "Kassab, S.Z."
+      },
+      {
+        "literal": "Kandil, H.A."
+      },
+      {
+        "literal": "Warda, H.A."
+      },
+      {
+        "literal": "Ahmed, W.H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ijheatfluidflow.2008.09.002"
+  },
+  {
+    "id": "SRC-000116",
+    "type": "article-journal",
+    "title": "Effect of submergence ratio on the liquid phase velocity, efficiency and void fraction in an air-lift pump",
+    "author": [
+      {
+        "literal": "Tighzert, H."
+      },
+      {
+        "literal": "Brahimi, M."
+      },
+      {
+        "literal": "Kechroud, N."
+      },
+      {
+        "literal": "Benabbas, F."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.petrol.2013.08.047"
+  },
+  {
+    "id": "SRC-000117",
+    "type": "article-journal",
+    "title": "Two-Phase Flow Mass Transfer Analysis of Airlift Pump for Aquaculture Applications",
+    "author": [
+      {
+        "literal": "Abed, R."
+      },
+      {
+        "literal": "Hussein, M.M."
+      },
+      {
+        "literal": "Ahmed, W.H."
+      },
+      {
+        "literal": "Abdou, S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.3390/fluids6060226"
+  },
+  {
+    "id": "SRC-000118",
+    "type": "article-journal",
+    "title": "Impact of fish feed on airlift pumps in aquaculture systems",
+    "author": [
+      {
+        "literal": "Moses, D."
+      },
+      {
+        "literal": "Colt, J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaeng.2017.12.001"
+  },
+  {
+    "id": "SRC-000119",
+    "type": "article-journal",
+    "title": "Effects of tube diameter and submergence ratio on bubble pattern and performance of air-lift pump",
+    "author": [
+      {
+        "literal": "Kim, S.H."
+      },
+      {
+        "literal": "Sohn, C.H."
+      },
+      {
+        "literal": "Hwang, J.Y."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ijmultiphaseflow.2013.09.007"
+  },
+  {
+    "id": "SRC-000120",
+    "type": "report",
+    "title": "Characterization of particle removal in an airlift pump with a U-bend",
+    "author": [
+      {
+        "literal": "Nigardsøy, B.S."
+      },
+      {
+        "literal": "Nilsen, V."
+      },
+      {
+        "literal": "Karlsen, T.A."
+      },
+      {
+        "literal": "Mossige, E.J.L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "note": "arXiv:2302.12655"
+  },
+  {
+    "id": "SRC-000121",
+    "type": "article-journal",
+    "title": "Large-Scale Cultivation of Spirulina for Biological CO2 Mitigation in Open Raceway Ponds Using Purified CO2 From a Coal Chemical Flue Gas",
+    "author": [
+      {
+        "literal": "Zhu, B. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.3389/fbioe.2019.00441",
+    "note": "PMID:31998706"
+  },
+  {
+    "id": "SRC-000122",
+    "type": "article-journal",
+    "title": "Promoting helix pitch and trichome length of Spirulina platensis through flue gas CO2 supply",
+    "author": [
+      {
+        "literal": "Cheng, J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.biortech.2018.04.017",
+    "note": "PMID:29654997"
+  },
+  {
+    "id": "SRC-000123",
+    "type": "article-journal",
+    "title": "Biological CO2 mitigation from coal power plant by Chlorella fusca and Spirulina sp.",
+    "author": [
+      {
+        "literal": "Duarte, J.H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.biortech.2017.03.066"
+  },
+  {
+    "id": "SRC-000124",
+    "type": "article-journal",
+    "title": "CO2 flue gas capture for cultivation of Spirulina platensis in paper mill effluent medium",
+    "author": [
+      {
+        "literal": "Setiawan, A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1063/1.5115643"
+  },
+  {
+    "id": "SRC-000125",
+    "type": "article-journal",
+    "title": "Combination of utilization of CO2 from flue gas of biomass power plant and medium recycling to enhance cost-effective Spirulina production",
+    "author": [
+      {
+        "literal": "Cui, H. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10811-019-1736-y"
+  },
+  {
+    "id": "SRC-000126",
+    "type": "article-journal",
+    "title": "Tolerance Comparison Among Selected Spirulina Strains Cultured Under High Carbon Dioxide and Coal Power Plant Flue Gas Supplements",
+    "author": [
+      {
+        "literal": "Zhao, Q. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11802-021-4783-3"
+  },
+  {
+    "id": "SRC-000127",
+    "type": "article-journal",
+    "title": "Flue gas compounds and microalgae: (Bio-)chemical interactions leading to biotechnological opportunities",
+    "author": [
+      {
+        "literal": "Van den Hende, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.biotechadv.2012.02.015"
+  },
+  {
+    "id": "SRC-000128",
+    "type": "article-journal",
+    "title": "CO2, NOx and SOx removal from flue gas via microalgae cultivation: A critical review",
+    "author": [
+      {
+        "literal": "Yen, H.-W. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1002/biot.201400707"
+  },
+  {
+    "id": "SRC-000129",
+    "type": "article-journal",
+    "title": "Impact of heavy metals from flue gas integration with microalgae production",
+    "author": [
+      {
+        "literal": "Napan, K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.algal.2015.01.003"
+  },
+  {
+    "id": "SRC-000130",
+    "type": "article-journal",
+    "title": "Contamination levels in biomass and spent media from algal cultivation system contaminated with heavy metals",
+    "author": [
+      {
+        "literal": "Napan, K. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.algal.2016.05.009"
+  },
+  {
+    "id": "SRC-000131",
+    "type": "article-journal",
+    "title": "Internet of Things (IoT)-based aquaculture: An overview of IoT application on water quality monitoring",
+    "author": [
+      {
+        "literal": "Prapti, D.R. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.12637"
+  },
+  {
+    "id": "SRC-000132",
+    "type": "article-journal",
+    "title": "Sustainable aquaculture development: a review on the roles of cloud computing, internet of things and artificial intelligence",
+    "author": [
+      {
+        "literal": "Mustapha, U.F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.12559"
+  },
+  {
+    "id": "SRC-000133",
+    "type": "article-journal",
+    "title": "Deep learning for smart fish farming: applications, opportunities and challenges",
+    "author": [
+      {
+        "literal": "Yang, X. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.12464"
+  },
+  {
+    "id": "SRC-000134",
+    "type": "article-journal",
+    "title": "A survey of fish behaviour quantification indexes and methods in aquaculture",
+    "author": [
+      {
+        "literal": "An, D. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.12564"
+  },
+  {
+    "id": "SRC-000135",
+    "type": "article-journal",
+    "title": "Recent advances in acoustic technology for aquaculture",
+    "author": [
+      {
+        "literal": "Li, D. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.12842"
+  },
+  {
+    "id": "SRC-000136",
+    "type": "article-journal",
+    "title": "Data Driven Insight Into Fish Behaviour and Their Use for Precision Aquaculture",
+    "author": [
+      {
+        "literal": "O’Donncha, F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.3389/fanim.2021.695054"
+  },
+  {
+    "id": "SRC-000137",
+    "type": "article-journal",
+    "title": "Review of Dissolved Oxygen Detection Technology: From Laboratory Analysis to Online Intelligent Detection",
+    "author": [
+      {
+        "literal": "Wei, Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.3390/s19183995"
+  },
+  {
+    "id": "SRC-000138",
+    "type": "article-journal",
+    "title": "Fish Tracking, Counting, and Behaviour Analysis in Digital Aquaculture: A Comprehensive Survey",
+    "author": [
+      {
+        "literal": "Cui, Y. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1111/raq.13001"
+  },
+  {
+    "id": "SRC-000139",
+    "type": "article-journal",
+    "title": "Evaluating data quality in the dissolved oxygen monitoring of Atlantic salmon sea cages",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.3389/faquc.2026.1881186"
+  },
+  {
+    "id": "SRC-000140",
+    "type": "report",
+    "title": "Towards Precision Aquaculture: A High Performance, Cost-effective IoT approach",
+    "author": [
+      {
+        "literal": "Teixeira, T. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "note": "arXiv:2105.11493"
+  },
+  {
+    "id": "SRC-000141",
+    "type": "article-journal",
+    "title": "Hypoxia tolerance in fish depends on catabolic preference between lipids and carbohydrates",
+    "author": [
+      {
+        "literal": "Ma, Q. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.24272/j.issn.2095-8137.2023.098",
+    "note": "PMID:37721105"
+  },
+  {
+    "id": "SRC-000142",
+    "type": "article-journal",
+    "title": "A comparative study on the tolerance of tilapia (Oreochromis niloticus) to high carbohydrate and high lipid diets",
+    "author": [
+      {
+        "literal": "Ning, L. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aninu.2023.01.007",
+    "note": "PMID:37123615"
+  },
+  {
+    "id": "SRC-000143",
+    "type": "article-journal",
+    "title": "Uridine alleviates high-carbohydrate diet-induced metabolic syndromes by activating sirt1/AMPK signaling pathway and promoting glycogen synthesis in Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aninu.2023.03.010",
+    "note": "PMID:37252330"
+  },
+  {
+    "id": "SRC-000144",
+    "type": "article-journal",
+    "title": "Lactobacillus plantarum Ameliorates High-Carbohydrate Diet-Induced Hepatic Lipid Accumulation and Oxidative Stress by Upregulating Uridine Synthesis",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.3390/antiox11071238",
+    "note": "PMID:35883730"
+  },
+  {
+    "id": "SRC-000145",
+    "type": "article-journal",
+    "title": "Early feeding with hyperglucidic diet during fry stage exerts long-term positive effects on nutrient metabolism and growth performance in adult tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1017/jns.2020.34",
+    "note": "PMID:32983425"
+  },
+  {
+    "id": "SRC-000146",
+    "type": "article-journal",
+    "title": "Inhibition of gastric acid secretion with omeprazole affects fish specific dynamic action and growth rate: Implications for the development of phenotypic stomach loss",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.3389/fphys.2022.966447",
+    "note": "PMID:36237533"
+  },
+  {
+    "id": "SRC-000147",
+    "type": "article-journal",
+    "title": "Systemic adaptation of lipid metabolism in response to low- and high-fat diet in Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "note": "PMID:26265749"
+  },
+  {
+    "id": "SRC-000148",
+    "type": "article-journal",
+    "title": "The Adaptive Characteristics of Cholesterol and Bile Acid Metabolism in Nile Tilapia Fed a High-Fat Diet",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "note": "PMID:36860444"
+  },
+  {
+    "id": "SRC-000149",
+    "type": "article-journal",
+    "title": "New insights into the influence of myo-inositol on carbohydrate metabolism during osmoregulation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "PMID:35647324"
+  },
+  {
+    "id": "SRC-000150",
+    "type": "article-journal",
+    "title": "Oligosaccharides improve the flesh quality and nutrition value of Nile tilapia fed with high carbohydrate diet",
+    "author": [
+      {
+        "literal": "Wu, H.-X. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fochms.2021.100040",
+    "note": "PMID:35415664"
+  },
+  {
+    "id": "SRC-000151",
+    "type": "article-journal",
+    "title": "Salinity-Dependent Shift in the Localization of Three Peptide Transporters along the Intestine of the Mozambique Tilapia",
+    "author": [
+      {
+        "literal": "Orozco, Z.G.A. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "note": "PMID:28167916"
+  },
+  {
+    "id": "SRC-000152",
+    "type": "article-journal",
+    "title": "Effects of fasting and refeeding on gene expression of slc15a1a, a gene encoding an oligopeptide transporter (PepT1), in the intestine of Mozambique tilapia",
+    "author": [
+      {
+        "literal": "Orozco, Z.G.A."
+      },
+      {
+        "literal": "Soma, S."
+      },
+      {
+        "literal": "Kaneko, T."
+      },
+      {
+        "literal": "Watanabe, S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpb.2016.09.006",
+    "note": "PMID:27693627"
+  },
+  {
+    "id": "SRC-000153",
+    "type": "article-journal",
+    "title": "Dietary electrolyte balance affects the nutrient digestibility and maintenance energy expenditure of Nile tilapia",
+    "author": [
+      {
+        "literal": "Saravanan, S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1017/S0007114513001323",
+    "note": "PMID:23631834"
+  },
+  {
+    "id": "SRC-000154",
+    "type": "article-journal",
+    "title": "Simultaneous stimulation of glycolysis and gluconeogenesis by feeding in anterior intestine of Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "note": "PMID:28619994"
+  },
+  {
+    "id": "SRC-000155",
+    "type": "article-journal",
+    "title": "Cloning and molecular characterization of the glucose transporter 1 in tilapia (Oreochromis niloticus)",
+    "author": [
+      {
+        "literal": "Hrytsenko, O."
+      },
+      {
+        "literal": "Pohajdak, B."
+      },
+      {
+        "literal": "Xu, B.-Y."
+      },
+      {
+        "literal": "Morrison, C."
+      },
+      {
+        "literal": "van Tol, B."
+      },
+      {
+        "literal": "Wright, J.R. Jr."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ygcen.2009.07.017",
+    "note": "PMID:19651126"
+  },
+  {
+    "id": "SRC-000156",
+    "type": "article-journal",
+    "title": "Dietary hormonal modification of growth, intestinal ATPase, and glucose transport in tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "note": "PMID:2541623"
+  },
+  {
+    "id": "SRC-000157",
+    "type": "article-journal",
+    "title": "Endocrine cells producing peptide hormones in the intestine of Nile tilapia: distribution and effects of feeding and fasting on the cell density",
+    "author": [
+      {
+        "literal": "Pereira, R.T."
+      },
+      {
+        "literal": "de Freitas, T.R."
+      },
+      {
+        "literal": "de Oliveira, I.R.C."
+      },
+      {
+        "literal": "Costa, L.S."
+      },
+      {
+        "literal": "Vigliano, F.A."
+      },
+      {
+        "literal": "Rosa, P.V."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-017-0380-1",
+    "note": "PMID:28501979"
+  },
+  {
+    "id": "SRC-000158",
+    "type": "article-journal",
+    "title": "Gene expression, enzyme activity and performance of Nile tilapia larvae fed with diets of different CP levels",
+    "author": [
+      {
+        "literal": "Silva, W.S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1017/S175173111800318X",
+    "note": "PMID:30501685"
+  },
+  {
+    "id": "SRC-000159",
+    "type": "article-journal",
+    "title": "Digestive enzyme activity in the intestine of Nile tilapia under pond and cage farming systems",
+    "author": [
+      {
+        "literal": "Santos, J.F. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10695-016-0215-5",
+    "note": "PMID:27021899"
+  },
+  {
+    "id": "SRC-000160",
+    "type": "article-journal",
+    "title": "Synchronization to light and mealtime of daily rhythms of locomotor activity, plasma glucose and digestive enzymes in the Nile tilapia",
+    "author": [
+      {
+        "literal": "Guerra-Santos, B. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpa.2016.11.006",
+    "note": "PMID:27845249"
+  },
+  {
+    "id": "SRC-000161",
+    "type": "article-journal",
+    "title": "Alkalinity exposure induced growth inhibition, intestinal histopathological changes, and down-regulated nutrient transporter expression in Nile Tilapia: The ameliorative role of dietary camel whey protein hydrolysates",
+    "author": [
+      {
+        "literal": "Alsubaie, N. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpb.2025.111074",
+    "note": "PMID:39880300"
+  },
+  {
+    "id": "SRC-000162",
+    "type": "article-journal",
+    "title": "The effect of replacement of fish meal with Amino Acids and Optimized Protein Levels in the diet of the Nile Tilapia Oreochromis niloticus",
+    "author": [
+      {
+        "literal": "Abdel-Warith, A.-W. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1590/1519-6984.189413",
+    "note": "PMID:30379206"
+  },
+  {
+    "id": "SRC-000163",
+    "type": "article-journal",
+    "title": "Influence of dietary non-essential amino acid profile on growth performance and amino acid metabolism of Nile tilapia",
+    "author": [
+      {
+        "literal": "Gaye-Siessegger, J. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cbpa.2006.09.025",
+    "note": "PMID:17157045"
+  },
+  {
+    "id": "SRC-000164",
+    "type": "article-journal",
+    "title": "Dietary histidine requirement of juvenile Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2016.06.038"
+  },
+  {
+    "id": "SRC-000165",
+    "type": "article-journal",
+    "title": "Histidine requirement of Nile tilapia at grow-out stage",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.37496/rbz4920180210"
+  },
+  {
+    "id": "SRC-000166",
+    "type": "article-journal",
+    "title": "Dietary arginine requirement of juvenile GIFT strain Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1111/are.15315"
+  },
+  {
+    "id": "SRC-000167",
+    "type": "article-journal",
+    "title": "Dietary isoleucine requirement and its effects on growth and muscle metabolism of Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aquaculture.2021.736645"
+  },
+  {
+    "id": "SRC-000168",
+    "type": "article-journal",
+    "title": "Dietary valine requirement of juvenile Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1111/anu.12562"
+  },
+  {
+    "id": "SRC-000169",
+    "type": "article-journal",
+    "title": "Taurine supplementation alters metabolism in Nile tilapia: a metabolomics approach",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1021/acs.jafc.7b03182"
+  },
+  {
+    "id": "SRC-000170",
+    "type": "article-journal",
+    "title": "Dietary L-arginine regulates intestinal microbiota and fatty acid oxidation in Nile tilapia",
+    "author": [
+      {
+        "literal": "Authors not fully resolved"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "note": "PMID:34212252"
+  },
+  {
+    "id": "SRC-000171",
+    "type": "article-journal",
+    "title": "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia",
+    "author": [
+      {
+        "literal": "Carneiro, C.L.S. et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1111/jpn.70086",
+    "note": "PMID:42365622"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceLink",
+  "type": "object",
+  "required": [
+    "link_id",
+    "subject_type",
+    "subject_id",
+    "relation",
+    "object_type",
+    "object_id"
+  ],
+  "properties": {
+    "link_id": {
+      "type": "string",
+      "pattern": "^LINK-[0-9]{6}$"
+    },
+    "relation": {
+      "enum": [
+        "SUPPORTED_BY",
+        "CONTRADICTED_BY",
+        "QUALIFIED_BY",
+        "EXPLAINS",
+        "APPLIES_TO",
+        "DOES_NOT_APPLY_TO",
+        "SUPERSEDES"
+      ]
+    }
+  }
+}

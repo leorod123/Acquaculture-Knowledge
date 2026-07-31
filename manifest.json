@@ -1,0 +1,297 @@
+{
+  "package": "aquaculture_knowledge_v02_canonical",
+  "version": "0.2.0",
+  "created_at": "2026-07-30T17:12:00-03:00",
+  "lineage": {
+    "parent_package": "aquaculture_knowledge_v01",
+    "parent_sha256": "af2c7602ac8f6c64693f92c179aca42f6e60e7136ccf7678b21eb41f6251e390",
+    "parent_source_count": 88,
+    "last_round_in_parent": 7,
+    "last_round": 15,
+    "sources_added": 83,
+    "duplicates_rejected": 0
+  },
+  "counts": {
+    "sources": 171,
+    "studies": 171,
+    "claims": 171,
+    "concepts": 159,
+    "mechanisms": 23,
+    "evidence_links": 171,
+    "research_gaps": 62,
+    "topic_syntheses": 15,
+    "rounds": 15
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1007,
+      "sha256": "5930985c60a6a795e71b3b8697b6ad09e2b23e275433f08268f9390c5a8f878f"
+    },
+    {
+      "path": "bibliography/library.bib",
+      "bytes": 41904,
+      "sha256": "b202159b70ad44be97c2ff2fad3b3460ee9ebc4c8c9c21cdff88c79c997a1828"
+    },
+    {
+      "path": "bibliography/library.csl.json",
+      "bytes": 73523,
+      "sha256": "833b6dddacb6eab15a09c5d3e8089defd8b527ad31bf9e47d865d0f271c9dd30"
+    },
+    {
+      "path": "data/claims.jsonl",
+      "bytes": 119921,
+      "sha256": "383bc9bbac4223a0ea310ec581bbfb5a0f04bfb916f4a8e6df22c6154006eee2"
+    },
+    {
+      "path": "data/concepts.jsonl",
+      "bytes": 26469,
+      "sha256": "ac67bfdcd2e6b12160c60a042acd273e45f42abd39e9658c0650b9485e83260f"
+    },
+    {
+      "path": "data/decisions.jsonl",
+      "bytes": 358,
+      "sha256": "214d5ae563668e86bfafe90e79ea75ef0c34db9110fb3638cb85a4d356333520"
+    },
+    {
+      "path": "data/evidence_links.jsonl",
+      "bytes": 43331,
+      "sha256": "bf75edbc1f1bd07908561d1a9bb4406a3c00996926b10e5441548f9b5818e2c0"
+    },
+    {
+      "path": "data/mechanisms.jsonl",
+      "bytes": 7674,
+      "sha256": "54d4dfd4f04ba801d3498f788d0343bb904c0ede3b4faf3a2fcc938582a7aec4"
+    },
+    {
+      "path": "data/research_gaps.jsonl",
+      "bytes": 15431,
+      "sha256": "12d837830deea8bfa2989c10247368ab98e45379b4b4479587b2b24f6380ad20"
+    },
+    {
+      "path": "data/sources.jsonl",
+      "bytes": 143101,
+      "sha256": "4fa49b1b7e58feafea590e3d8e5c6064ac994c707a01b7dbc500671b1f5c7063"
+    },
+    {
+      "path": "data/studies.jsonl",
+      "bytes": 100480,
+      "sha256": "fce6c2ded400ecb020665ddb888d0f830e374d41105a2a6e8b8a4b56c854a590"
+    },
+    {
+      "path": "data/topic_syntheses.jsonl",
+      "bytes": 10024,
+      "sha256": "cafa40fd677ee35443e6918b451b27e91f35cefe78f71ad94d93dd527e75119b"
+    },
+    {
+      "path": "exports/sources.csv",
+      "bytes": 38115,
+      "sha256": "93c658a0574c69529f3377e40c457ec64de0dc027c9a4627f330affbe9ec2f73"
+    },
+    {
+      "path": "knowledge.sqlite",
+      "bytes": 626688,
+      "sha256": "34628987e1b56cad5de5835a1e66ebf88c1aaf9f641257bdebef705e0bca779c"
+    },
+    {
+      "path": "rounds/round-001.json",
+      "bytes": 884,
+      "sha256": "f2fa26f01c433824f5fb20c79a5a72e0d8d184d6e76047e696b30f9c8d5849fc"
+    },
+    {
+      "path": "rounds/round-002.json",
+      "bytes": 1022,
+      "sha256": "34b2cd14b08815616ed7d7a16646c0f4e179ed8cac397766b6280a98925f541e"
+    },
+    {
+      "path": "rounds/round-003.json",
+      "bytes": 1068,
+      "sha256": "d7670306137adb9e12b7a40295957c026680e2021d533b7a759c7ba7de4bea8d"
+    },
+    {
+      "path": "rounds/round-004.json",
+      "bytes": 1026,
+      "sha256": "801ecec0cb4870ce917ceb707edc0b939a65dfb0ce7c33dbc9246af67c3fa8bc"
+    },
+    {
+      "path": "rounds/round-005.json",
+      "bytes": 974,
+      "sha256": "fc92af268cce249849276f84de01c317ab3d1a08a9df0560ca479ca504f6501b"
+    },
+    {
+      "path": "rounds/round-006.json",
+      "bytes": 945,
+      "sha256": "bc4b4a8f014d3d52cef1149c5f5dfd33738c98881aafab4587682b32cde4fa84"
+    },
+    {
+      "path": "rounds/round-007.json",
+      "bytes": 960,
+      "sha256": "b8d5805c87d660a9e979c2acde704ad36d687e2df2ae38a02652f81ef0a3b4e8"
+    },
+    {
+      "path": "rounds/round-008.json",
+      "bytes": 912,
+      "sha256": "1fb30d6eaa71f8dd8cd3bdc4f225c444f202883f6cbe8fed3955bc2e32ff5e5f"
+    },
+    {
+      "path": "rounds/round-009.json",
+      "bytes": 1052,
+      "sha256": "ec645901c20dc9077bf29cca67719bf0fc141425a5bda11b36299c9487730641"
+    },
+    {
+      "path": "rounds/round-010.json",
+      "bytes": 937,
+      "sha256": "098ebafd5ab9c19e0dad719be33670cd3582dcaaf27e8e6a408df0c791186da4"
+    },
+    {
+      "path": "rounds/round-011.json",
+      "bytes": 924,
+      "sha256": "12436adfe6efba433386a556fe36cf91d04bef9f150cad56adfd0a026ec07631"
+    },
+    {
+      "path": "rounds/round-012.json",
+      "bytes": 919,
+      "sha256": "b5ab93e554402888160fec4099a1b157ea51bfca66759aa206b67901cd108978"
+    },
+    {
+      "path": "rounds/round-013.json",
+      "bytes": 946,
+      "sha256": "50e7981c26fff3a89b6dff4fe31612f534045af503420ab79c10d282f6f24404"
+    },
+    {
+      "path": "rounds/round-014.json",
+      "bytes": 1006,
+      "sha256": "39264d7e8dad5ec98bc3f4b6e9429cc0e04237729badba306ab7d743267d463e"
+    },
+    {
+      "path": "rounds/round-015.json",
+      "bytes": 939,
+      "sha256": "77388a65080679821adf1816a8d55a7bea26845b546463c9f560f8b56b825947"
+    },
+    {
+      "path": "schemas/claim.schema.json",
+      "bytes": 472,
+      "sha256": "1160df51c02875b378176bbd32546b7c7e46d616f3dff7cff2565799a4a649f9"
+    },
+    {
+      "path": "schemas/evidence_link.schema.json",
+      "bytes": 556,
+      "sha256": "c9c61fd1fa94d1cde039dffb955b65994ba82918e8b8460f296cff2fb261e407"
+    },
+    {
+      "path": "schemas/mechanism.schema.json",
+      "bytes": 463,
+      "sha256": "d24e2756388a6f3dfa388eef97e0840e97cba502e83710d7791f06a622f8f77f"
+    },
+    {
+      "path": "schemas/research_gap.schema.json",
+      "bytes": 376,
+      "sha256": "142b36292b2678c8498dfed2cf477a28835ddeaa8eb4957730ccf92c6c708dd4"
+    },
+    {
+      "path": "schemas/source.schema.json",
+      "bytes": 907,
+      "sha256": "b0d12a6b309bfeeecbfbfffd018f01c2f63ddad7e680aa13b819c3014629f2ec"
+    },
+    {
+      "path": "schemas/study.schema.json",
+      "bytes": 487,
+      "sha256": "396a4854539ebb1da5c29c0fe3911633eee11731d31cd3f7ef8367c47048a2fb"
+    },
+    {
+      "path": "scripts/build_markdown.py",
+      "bytes": 191,
+      "sha256": "5262e7346f35a536a88afb774639185da92c8669114efc286cd0e775418b1745"
+    },
+    {
+      "path": "scripts/build_sqlite.py",
+      "bytes": 575,
+      "sha256": "d7a1991c1823c3a80a28f834438e6d268a1c6e936bcd3c4ed2c8f03878baa963"
+    },
+    {
+      "path": "scripts/validate_cumulative.py",
+      "bytes": 806,
+      "sha256": "c54228c54c3ebac7adc2cb7ece2472aac91603ff9de8cbc3416c3e3941237ecd"
+    },
+    {
+      "path": "scripts/validate_jsonl.py",
+      "bytes": 456,
+      "sha256": "59698852df326b9aceb1e66777e58b3a060f8c1a61504b6f99bf5c9a271ef314"
+    },
+    {
+      "path": "syntheses/01-physiology-metabolism.md",
+      "bytes": 4182,
+      "sha256": "46806878b2158c4af2ae49bd506927825d4d42e437fafa7bf9068d4798a033cd"
+    },
+    {
+      "path": "syntheses/02-amino-acids-nitrogen.md",
+      "bytes": 5066,
+      "sha256": "a748cc22bae2fcf8d78f4b232a1637c94576b1e4e7bf6b5130ead2a6a1d288ac"
+    },
+    {
+      "path": "syntheses/03-vitamins-minerals.md",
+      "bytes": 5701,
+      "sha256": "f31d5e8d2e13c7377243acccc906f423eb062e514d37dfefef7c950773134440"
+    },
+    {
+      "path": "syntheses/04-osmoregulation-water-quality.md",
+      "bytes": 5357,
+      "sha256": "f07c7db0dc02afc3168965f2ef99d16b4cc46254dec0e391440f1e20a9752ccf"
+    },
+    {
+      "path": "syntheses/05-oxygen-exercise-hydraulics.md",
+      "bytes": 5073,
+      "sha256": "66ec076f66923f9071c2cf5b8016dac7839b0fa1c90520c64a2cebc53735aa02"
+    },
+    {
+      "path": "syntheses/06-feeding-fcr.md",
+      "bytes": 4945,
+      "sha256": "bfb0615ab64e979d32d9ad481baeaa25cd6deb4a96f8af95cc06756b795a2589"
+    },
+    {
+      "path": "syntheses/07-spirulina-as-feed.md",
+      "bytes": 5393,
+      "sha256": "ef2767ebfcef547a45e9b3cb40319e22d0e21753267cbe0f87dcf3b28c2d697e"
+    },
+    {
+      "path": "syntheses/08-cultivo-spirulina.md",
+      "bytes": 3449,
+      "sha256": "a03dd79af2110441cc3c195f6c9f303784283b9c5d5317d70b41806222ca61de"
+    },
+    {
+      "path": "syntheses/09-digestato-recuperacao-nutrientes.md",
+      "bytes": 4209,
+      "sha256": "cd7a8a61de640e9858f78e70ceafe43ae1f23640b230c3ec6a6c56cae795fa91"
+    },
+    {
+      "path": "syntheses/10-airlifts-hidraulica.md",
+      "bytes": 3171,
+      "sha256": "7b7ac9fd3cf74b84f3716bdf85f0f00a8859fbd0d16024e42b6b53d81a3f616a"
+    },
+    {
+      "path": "syntheses/11-co2-gases-combustao.md",
+      "bytes": 3281,
+      "sha256": "3ff0e5bfaf0ce60bd0d0394c266585ad4f99c9429cefb0d533556a47601d6b22"
+    },
+    {
+      "path": "syntheses/12-sensores-automacao.md",
+      "bytes": 3155,
+      "sha256": "595b10395d9b0ba089e899726232bfa2d6c1c85064456e9ebab4329a2a5c9ebe"
+    },
+    {
+      "path": "syntheses/13-metabolismo-fisiologia-nutricional.md",
+      "bytes": 3571,
+      "sha256": "ca5a98f381e2d00582f1196063c37c9aed992454498c9c4cc80eb07eca0b1e81"
+    },
+    {
+      "path": "syntheses/14-digestao-absorcao-transportadores.md",
+      "bytes": 3948,
+      "sha256": "a0336f9c5176f21bb9cd6b64b0d841d4cb474900b822421db24f7269d525320c"
+    },
+    {
+      "path": "syntheses/15-proteina-aminoacidos.md",
+      "bytes": 3308,
+      "sha256": "97717923b11f8fe1a7854d19aea439cf2a150e531563334f53d2a15716d349bc"
+    }
+  ]
+}

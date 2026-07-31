@@ -1,0 +1,51 @@
+{
+  "round_id": "ROUND-0010",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Airlifts e hidráulica",
+  "source_ids": [
+    "SRC-000111",
+    "SRC-000112",
+    "SRC-000113",
+    "SRC-000114",
+    "SRC-000115",
+    "SRC-000116",
+    "SRC-000117",
+    "SRC-000118",
+    "SRC-000119",
+    "SRC-000120"
+  ],
+  "study_ids": [
+    "STUDY-000111",
+    "STUDY-000112",
+    "STUDY-000113",
+    "STUDY-000114",
+    "STUDY-000115",
+    "STUDY-000116",
+    "STUDY-000117",
+    "STUDY-000118",
+    "STUDY-000119",
+    "STUDY-000120"
+  ],
+  "claim_ids": [
+    "CLAIM-000111",
+    "CLAIM-000112",
+    "CLAIM-000113",
+    "CLAIM-000114",
+    "CLAIM-000115",
+    "CLAIM-000116",
+    "CLAIM-000117",
+    "CLAIM-000118",
+    "CLAIM-000119",
+    "CLAIM-000120"
+  ],
+  "gap_ids": [
+    "GAP-000031",
+    "GAP-000032",
+    "GAP-000033",
+    "GAP-000034",
+    "GAP-000035",
+    "GAP-000036"
+  ],
+  "source_count_added": 10,
+  "status": "completed"
+}

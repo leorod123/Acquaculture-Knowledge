@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mechanism",
+  "type": "object",
+  "required": [
+    "mechanism_id",
+    "name",
+    "description",
+    "validation_state"
+  ],
+  "properties": {
+    "mechanism_id": {
+      "type": "string",
+      "pattern": "^MECH-[0-9]{6}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "validation_state": {
+      "type": "string"
+    }
+  }
+}

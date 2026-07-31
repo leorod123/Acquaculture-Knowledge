@@ -1,0 +1,53 @@
+{
+  "round_id": "ROUND-0014",
+  "executed_at": "2026-07-30T17:12:00-03:00",
+  "focus": "Digestão, absorção e transportadores intestinais",
+  "source_ids": [
+    "SRC-000151",
+    "SRC-000152",
+    "SRC-000153",
+    "SRC-000154",
+    "SRC-000155",
+    "SRC-000156",
+    "SRC-000157",
+    "SRC-000158",
+    "SRC-000159",
+    "SRC-000160",
+    "SRC-000161"
+  ],
+  "study_ids": [
+    "STUDY-000151",
+    "STUDY-000152",
+    "STUDY-000153",
+    "STUDY-000154",
+    "STUDY-000155",
+    "STUDY-000156",
+    "STUDY-000157",
+    "STUDY-000158",
+    "STUDY-000159",
+    "STUDY-000160",
+    "STUDY-000161"
+  ],
+  "claim_ids": [
+    "CLAIM-000151",
+    "CLAIM-000152",
+    "CLAIM-000153",
+    "CLAIM-000154",
+    "CLAIM-000155",
+    "CLAIM-000156",
+    "CLAIM-000157",
+    "CLAIM-000158",
+    "CLAIM-000159",
+    "CLAIM-000160",
+    "CLAIM-000161"
+  ],
+  "gap_ids": [
+    "GAP-000052",
+    "GAP-000053",
+    "GAP-000054",
+    "GAP-000055",
+    "GAP-000056"
+  ],
+  "source_count_added": 11,
+  "status": "completed"
+}
